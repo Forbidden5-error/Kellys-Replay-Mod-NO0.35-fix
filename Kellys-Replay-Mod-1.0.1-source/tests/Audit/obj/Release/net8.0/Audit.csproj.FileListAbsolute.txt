@@ -1,0 +1,17 @@
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.AssemblyInfoInputs.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.AssemblyInfo.cs
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.csproj.CoreCompileInputs.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\bin\Release\net8.0\Audit.exe
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\bin\Release\net8.0\Audit.deps.json
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\bin\Release\net8.0\Audit.runtimeconfig.json
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\bin\Release\net8.0\Audit.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\bin\Release\net8.0\Audit.pdb
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\bin\Release\net8.0\Mono.Cecil.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.csproj.AssemblyReference.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.csproj.Up2Date
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\refint\Audit.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.pdb
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\Audit.genruntimeconfig.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Audit\obj\Release\net8.0\ref\Audit.dll

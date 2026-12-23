@@ -1,0 +1,15 @@
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.csproj.AssemblyReference.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.IgnoresAccessChecksTo.cs
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.csproj.CoreCompileInputs.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\ReplayMod.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\ReplayMod.pdb
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\AsmResolver.DotNet.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\AsmResolver.PE.File.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\AsmResolver.PE.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\AsmResolver.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\BepInEx.AssemblyPublicizer.MSBuild.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\bin\Release\net472\BepInEx.AssemblyPublicizer.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.csproj.Up2Date
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\src\obj\Release\net472\ReplayMod.pdb

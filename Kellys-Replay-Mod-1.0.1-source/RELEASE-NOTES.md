@@ -8,7 +8,9 @@ Record a mission, then replay it with a timeline, free and tracking cameras, cam
 - Cargo and weapon guards no longer depend directly on the removed `MountedCargo` API.
 - Fixed plugin startup against 0.35's replacement airdrop RPC and updated the Pathfinder replay patch for the current method signature.
 - Replay aircraft bodies are now kinematic, preventing native aerodynamic forces from tilting taxiing aircraft between recorded poses.
-- Fixed the "Camera through terrain and objects" switch for 0.35's free-camera collision code.
+- Replay aircraft use Nuclear Option 0.35's simple-physics merge before the replay freezes bodies, retaining the native combined mass and center-of-mass setup while preventing separate AeroPart bodies from simulating off-hierarchy.
+- Replay-owned aero collisions and tensor breaks no longer invent damage or detach parts; recorded damage events remain active.
+- Camera-through-world now bypasses all 0.35 free-camera Linecasts and the updated water-height clamp.
 
 ## Highlights
 

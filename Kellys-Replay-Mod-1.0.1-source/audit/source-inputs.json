@@ -1,0 +1,2547 @@
+{
+    "schema":  2,
+    "modLocalSourceCount":  306,
+    "disclosedHelperCount":  1,
+    "helper":  {
+                   "file":  "IgnoresAccessChecksToAttribute.cs",
+                   "sha256":  "676A48514D13F5490463A3DA3DB3024F92AAC56A6AFA6CFC71D9E1B2C30993F1",
+                   "version":  "0.4.3",
+                   "package":  "BepInEx.AssemblyPublicizer.MSBuild"
+               },
+    "referenceNames":  [
+                           "System.IO.Compression",
+                           "Assembly-CSharp",
+                           "UnityEngine",
+                           "Newtonsoft.Json",
+                           "UniTask",
+                           "RuntimeTransformHandle",
+                           "Mirage",
+                           "Unity.Mathematics",
+                           "UnityEngine.CoreModule",
+                           "UnityEngine.PhysicsModule",
+                           "UnityEngine.InputLegacyModule",
+                           "UnityEngine.IMGUIModule",
+                           "UnityEngine.AudioModule",
+                           "UnityEngine.ParticleSystemModule",
+                           "BepInEx",
+                           "0Harmony",
+                           "UnityEngine.JSONSerializeModule",
+                           "UnityEngine.UIModule",
+                           "UnityEngine.UI",
+                           "Unity.TextMeshPro",
+                           "UnityEngine.TextRenderingModule",
+                           "UnityEngine.ScreenCaptureModule",
+                           "UnityEngine.ImageConversionModule",
+                           "System",
+                           "System.Data",
+                           "System.Drawing",
+                           "System.Xml",
+                           "System.Core",
+                           "System.Runtime.Serialization",
+                           "System.Xml.Linq",
+                           "System.Numerics",
+                           "System.IO.Compression.FileSystem",
+                           "mscorlib"
+                       ],
+    "sourceFiles":  [
+                        {
+                            "sha256":  "AB27B75D6F4CB592262B173EDF91F3A0C227701F15F30189DD68B9E408078080",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/MissileStoresEvent.cs"
+                        },
+                        {
+                            "sha256":  "5E001827D3B98C9278A54D0107F4C851B4A2CD3BAC32EEAE64B2A9541FEF2F5A",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/PartDamageEvent.cs"
+                        },
+                        {
+                            "sha256":  "7ED1D76D1EB84C12921B75FD48705CA9B37624A48536BB681B7196FD350BEB57",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/MissileMountStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "3E081FB7478E17D16D88ACC99F3503FFD42C00FCE2E3ECB3A85B0725DFE4D587",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/MissileStatusEvent.cs"
+                        },
+                        {
+                            "sha256":  "3E83DDBE9D7C31D054967774F3742456D6956F631BC8F82FA3A6313C5013AD78",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/PilotEjectionStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "E5427BE7B02A969CCE0C091747CDF67005243725172631D4316B89BE1F5A28CD",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/SpawnEvent.cs"
+                        },
+                        {
+                            "sha256":  "ABC556BD8E3FBC4913857397D601BAA48F88B25FE93489A6F569D17FBCADC27E",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/UnitStatusEvent.cs"
+                        },
+                        {
+                            "sha256":  "932C64317B96123A8F6873C81185EAB75794BEC3F7BFEFA7C19BD0EF2EBCA67C",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/SetActiveStationEvent.cs"
+                        },
+                        {
+                            "sha256":  "53D44067A77A69FEED676DB1E769B0CF7D9997B87E76D6EA52875D7071B41DC9",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/SetGearEvent.cs"
+                        },
+                        {
+                            "sha256":  "50B6149A7A8BCA68D8F8FDC6AF1F2B76AAF2AFD73D4FEAFF163D40CA871719C9",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/MissileDetonationEvent.cs"
+                        },
+                        {
+                            "sha256":  "342238CA4B95C7AEAC8A54A124956877AF9AE7F2FC39C599DD6F81A305461873",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/FuelFlameStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "4F81117EEF0B71FDB7366D594B5362521D871FA64B9162BCF9894324DD09CFB2",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/FuelTankStatusEvent.cs"
+                        },
+                        {
+                            "sha256":  "4FC43CC181C1DA39DF5F4B4A2A72F31F42066942C16D88E77839C5F95435A000",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/EjectionEvent.cs"
+                        },
+                        {
+                            "sha256":  "DC52C230FB557FC2C7962DBEE53938CD8F575F3CE937919931B85473C9E1C9A1",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/EngineCoreStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "72F916D41D2570EACAFE1B5B0051E4B43BA4DB9394735194BDB19EF88F61F499",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/GunBulletEvent.cs"
+                        },
+                        {
+                            "sha256":  "865EF57CC7FAD6679A7FB4A5E8C2277B3ABE37C0250588A46BEC7D717F1272C8",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/LandingEvent.cs"
+                        },
+                        {
+                            "sha256":  "D81A4A384A993F479E64C3F45D0F1B9FCDD2A9CA3FB74D0BDDDD64B5C57A0471",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/MethodInvokeEvent.cs"
+                        },
+                        {
+                            "sha256":  "CCEC06EBC1350C01E11908A61C2771FC4597502EE30C2FB419CEC34E9AAAA4BC",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/GunSpinStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "1BBD092EDA064A26F7376CC78E32007B93BDB49105829B9822D444C994E7D645",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/HangarDoorStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "6E57825A33739A47837C95108515FC0F1CBF8AC4AD8B8C796996EA94278AAD77",
+                            "path":  "src/ReplayMod.Misc/SceneHelper.cs"
+                        },
+                        {
+                            "sha256":  "90E3745DB560863F71DF7F4412F301E7703C081A443762749A7901B569B1010A",
+                            "path":  "src/ReplayMod.Misc/Tools.cs"
+                        },
+                        {
+                            "sha256":  "CCE054D792C63882C6D13052A6EE64ECB0FB0605A0788929B9323AAA0F2B2E83",
+                            "path":  "src/ReplayMod.Misc/EventsHelper.cs"
+                        },
+                        {
+                            "sha256":  "8F2DCCFC17706C93D970F454708C594554AED3C368AEE393BA31B188259F93A6",
+                            "path":  "src/ReplayMod.Misc/ReflectionCache.cs"
+                        },
+                        {
+                            "sha256":  "5988F21DBFB74787114C81A72FB3BFAF76A8A60240947CB9F96D27E98F690919",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloCombatStatePatches.cs"
+                        },
+                        {
+                            "sha256":  "071929521A67485BCD38D31DF2DF7015502AE21A0782D24283FF4E5D5235133D",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloTransportStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "850A2BB68E875BE3945C1753DCE0EEFC314EA92862BDE6784558F83C138121B2",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotCombatModesPatch.cs"
+                        },
+                        {
+                            "sha256":  "A7E693BC6C41F86A870FC2C2F3D78015D70BBA37508A91E46BE651DA217498F3",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloLandingStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "3B9E2E9B3A3880B9CEDFB6C71B4F349A7605351C09AC8BD8BB120B2696533B56",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloTakeoffStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "D7E6FB937F14CB5673AAA810073D2CB2C161DD58E6751A403A91726B5C209E6E",
+                            "path":  "src/ReplayMod.Events/ReplayEventPool.cs"
+                        },
+                        {
+                            "sha256":  "113FB2D86311001A17B8612E62503EBE8DB7070514314CA99F5D5ABDA63AE9EA",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/UpdateTurretEvent.cs"
+                        },
+                        {
+                            "sha256":  "F42C600DA7829997CD2AA2ED1486F6A9504DB8E782B6F4C953887A5C3B6905D8",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/WeaponManagerFireEvent.cs"
+                        },
+                        {
+                            "sha256":  "E1C977B0CB8C76C65A12C12777090EE93D113880D2A46B5C972ADD1C9DBD67A8",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/UpdateInputsEvent.cs"
+                        },
+                        {
+                            "sha256":  "D26C299D7879D068C2CC09CC51644C41D0303E138DDC7EAD17783A544C6CFF69",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/UpdatePositionEvent.cs"
+                        },
+                        {
+                            "sha256":  "207D0BC0F153D3443A038C6EB24D9C85EE3D364F7632F46770D7BF7091329A74",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/WorldEnvironmentStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "5FF8B9A0D8893AD9186399A9731457B76DDBE02DA876090CB2A793D43FAB1748",
+                            "path":  "src/ReplayMod.Events/ReplayEventAttribute.cs"
+                        },
+                        {
+                            "sha256":  "F6623A73C477AC4D47D3C0C4F4F1E4E1A350C7F9CB2981E2731E48DA8AE8854C",
+                            "path":  "src/ReplayMod.Events/ReplayEventFactory.cs"
+                        },
+                        {
+                            "sha256":  "547DF0FC6DF28537896E5F50119628EBBF42CB8CF4BFCFCF363EB39E0BB9F4EA",
+                            "path":  "src/ReplayMod.Events/EventType.cs"
+                        },
+                        {
+                            "sha256":  "5CEBEA36E7D01223A726091F4CA4D85E62DAB92A81F1565B0200CFD6F73CFC33",
+                            "path":  "src/ReplayMod.Events/IReplayEvent.cs"
+                        },
+                        {
+                            "sha256":  "972D6ACB1A7252B830963ABA8BA4E9A34CDA27D82B8E2B357A9E0544D7471179",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Ejection.cs"
+                        },
+                        {
+                            "sha256":  "86D0601B683A344A56401CEF94826031166B1ABC9B12107ABE1AAAA7B7B336A8",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.EventShots.cs"
+                        },
+                        {
+                            "sha256":  "98C2EF0C981EFA2721E06C688F8383E72BA577602390A63F0858CA7451383DCA",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.ActorIdentity.cs"
+                        },
+                        {
+                            "sha256":  "0DE5E47C2E33A6C20ACDC0A1E6212CA68F4B280394CFE33E03FB9FEB01BD7494",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.cs"
+                        },
+                        {
+                            "sha256":  "9EB19404F74ADA7B96AE77C4EBFBE88262BEF505DFCA4289FAA855364515C849",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Framing.cs"
+                        },
+                        {
+                            "sha256":  "DB0582D620C94FFDA1D1F56FADA85A8BB7967232F3C4036231BC023F7C78D1D6",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.NativeCamera.cs"
+                        },
+                        {
+                            "sha256":  "C813C019DC89B393173A435EFC7C9A219E99A78CFF1EF222F08904E17B40F10E",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Path.cs"
+                        },
+                        {
+                            "sha256":  "17A8E62512049D064AFA14EAE6E7F65E19F112A6E2BF1C60EAB33D1052916E26",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Lights.cs"
+                        },
+                        {
+                            "sha256":  "4DA1DB96E61FB0590B6408472ABE7B2A7CE51AF750F27ECFBA097FCD030D1BFA",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Motion.cs"
+                        },
+                        {
+                            "sha256":  "6FC609E6E13EB18C2C778421916F9F6DEA8E870A1C99087F83F04F7AB2FC901E",
+                            "path":  "src/ReplayMod.Director/ReplayCameraPathPreview.cs"
+                        },
+                        {
+                            "sha256":  "6861D91F38142F20A455D0E3A94828D6238CC376E8C5BC5E2F7EAE824B7AA51E",
+                            "path":  "src/ReplayMod.Director/CaptureDiscoverySchedule.cs"
+                        },
+                        {
+                            "sha256":  "B3522684F9B02ACA424173A60752CA96A417567312A4B311DF18D8882A950EFC",
+                            "path":  "src/ReplayMod.Director/CleanCaptureImguiGuard.cs"
+                        },
+                        {
+                            "sha256":  "EDB08B53A136FB94660EFEEC3A6CF2D27FFBBBFE07E3DA9C515548E80B5020D4",
+                            "path":  "src/ReplayMod.Director/CameraTakeClock.cs"
+                        },
+                        {
+                            "sha256":  "E9250358A9D604C860E7B23862F3F58028237D03D9754BEAC3F1D8B26F6BF1D7",
+                            "path":  "src/ReplayMod.Director/CameraTargetBinding.cs"
+                        },
+                        {
+                            "sha256":  "C2393FC3CEA58C31BC10916CC3DF60A2BE798A443CF2E58ECB7D88908A8721E1",
+                            "path":  "src/ReplayMod.Director/DirectorProject.cs"
+                        },
+                        {
+                            "sha256":  "32AE9C51F41A7AE2ECB59D203D5FD4129B6C7B8843A9EB58241C0F9F5552E8A2",
+                            "path":  "src/ReplayMod.Director/PresentationOverrides.cs"
+                        },
+                        {
+                            "sha256":  "C9913115871B08B34E81613B5437EF80717B9D52ADDCEE63B6D05C78A403CDAA",
+                            "path":  "src/ReplayMod.Director/ProjectJsonCodec.cs"
+                        },
+                        {
+                            "sha256":  "649A1D63AC3E0F0023E46A87C9400B800A820854035EF767B1338FB9907A2D74",
+                            "path":  "src/ReplayMod.Director/DirectorUi.cs"
+                        },
+                        {
+                            "sha256":  "4E2E392308BB6B2F29676E51D63279D6FA4C2077268C7EB5EA811E2FF40160CB",
+                            "path":  "src/ReplayMod.Director/GuiCallbackFilter.cs"
+                        },
+                        {
+                            "sha256":  "1A31C3605AACCE5B6B18F712E2C0F39DD8461F0E934C38A270DBDBC6288C605B",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/BuildingStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "1244B676D0C5B7A2BC6E0761F16640C0D4CA85AA1AA0410702FC14026CCF0D7F",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/BulletEvent.cs"
+                        },
+                        {
+                            "sha256":  "EA7385038F68499897E6E05EF0632124F9797C4326F6D78F3A07B765D37C45C6",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftVisualLayoutEvent.cs"
+                        },
+                        {
+                            "sha256":  "C793E36AE056FE2ACC823CB537294072F6F0EB85B993BA93BF6C56DE10675C0E",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftVisualStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "F67EB4CDE2B5E19E633F20249CA7E1D9A5CC123380F2DE68824F3C39A45ADDD9",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/CargoMountStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "5F7788A04CA9A85448B159E78C3A96A1031DC2F1ECCD4812A5914C0BF9B5A382",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/DespawnEvent.cs"
+                        },
+                        {
+                            "sha256":  "5CB0463577046DCF1E694B04537513CC4B83044D27D443D923764108F024818B",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/DetachPartEvent.cs"
+                        },
+                        {
+                            "sha256":  "B55220115EDBF5FBA2AFF2FA691CF1EF35428C12734BEAABB583BFB8FE9055FB",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/CargoParachuteStateEvent.cs"
+                        },
+                        {
+                            "sha256":  "96683A2DDCD4E6022176BEFDC917554934A378EB5A8CDE49DB83562B14CF4A96",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/CountermeasureEvent.cs"
+                        },
+                        {
+                            "sha256":  "CA85EF47154A9AE5C669088242E5FC8EBB9A270A1C28E18009C1D4C280D73274",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftStatusEvent.cs"
+                        },
+                        {
+                            "sha256":  "840740122F35A2EF7D65062A5BBE6FB6F2111C1C05CE1BC9E4E61347D24B09C0",
+                            "path":  "src/ReplayMod.Director/StudioLightBeamProfile.cs"
+                        },
+                        {
+                            "sha256":  "C88A3BBC945F3692AFE0326C9DDDBE30380B4D5D4ADCEEFA7F4D5BF787B0CFFE",
+                            "path":  "src/ReplayMod.Director/StudioLightSettings.cs"
+                        },
+                        {
+                            "sha256":  "E869D492BB6451DE6237DA137F0270DFF7959AA8E11DFCEC62BC22B874118D44",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Seats.cs"
+                        },
+                        {
+                            "sha256":  "E3487D8548CC9B39781EF1832C97578E40349AC07DEEE6962E98DDC5C80E2987",
+                            "path":  "src/ReplayMod.Director/ReplayDirector.Visibility.cs"
+                        },
+                        {
+                            "sha256":  "F0021A91DB3149BE4C3C65D96C24141A4337162499EE9E6EE76EE8640BD7FA43",
+                            "path":  "src/ReplayMod.Director/TwoAircraftFraming.cs"
+                        },
+                        {
+                            "sha256":  "471467134C52BE63934F48DC201771F728D093FA11E67E14DBAC0E221E251F2C",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftLightingEvent.cs"
+                        },
+                        {
+                            "sha256":  "325101C8A766910BA15979A8C833564B88DA2522FAF782C596B804BBD8536C20",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftPartMotionEvent.cs"
+                        },
+                        {
+                            "sha256":  "6FB6A8340B1CA9AE006EABECDC2959E90364E9F9F7DDD1CFFDBE581703E00EC3",
+                            "path":  "src/ReplayMod.Director/VisibilityState.cs"
+                        },
+                        {
+                            "sha256":  "48FDF252A3B041F577FA0A768F7317CC4898A0A94C99FF951343C9F01FCB7A0C",
+                            "path":  "src/ReplayMod.Events.ConcreteEvents/ActorIdentityEvent.cs"
+                        },
+                        {
+                            "sha256":  "747474569D63508F9288AD5462B03A387C201370A8C07F5E1617C495F516A5DC",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotLandingStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "BEF498E0812848B586844B140EA72C87C36EB2A8F2AC41B514F1E6EAD3758302",
+                            "path":  "src/ReplayMod.UI/StudioInputPolicy.cs"
+                        },
+                        {
+                            "sha256":  "EC3403942F57DB93E5E5267B349B1FE587A498B96404209942D0F4CF0DB0BAF9",
+                            "path":  "src/ReplayMod.UI/StudioLightControlMath.cs"
+                        },
+                        {
+                            "sha256":  "A7BED3BE4E4DCF4DACFDDB202568AD3123EB6BF9EF3060E9A6040C11EB18B13D",
+                            "path":  "src/ReplayMod.UI/NativeSuiteStyle.cs"
+                        },
+                        {
+                            "sha256":  "424A614C74834CF0D3411B5F0AB3A9D245A0436B5AF4E80B280C01B589C6F249",
+                            "path":  "src/ReplayMod.UI/OverlayPlacement.cs"
+                        },
+                        {
+                            "sha256":  "338778B42D05EBD0083510932EDFC9BB4C13D7DD80E9BE634DF4132A74650297",
+                            "path":  "src/ReplayMod.UI/SuiteLayout.cs"
+                        },
+                        {
+                            "sha256":  "B0A326213FB7ECD86BD1BB166FB2E9A3EBD14094C70ACC6B997380506CBB9E56",
+                            "path":  "src/ReplayMod.UI/SuiteRecovery.cs"
+                        },
+                        {
+                            "sha256":  "E22D74AEFD918E6ECEEA522501B511FE1811A62A947565B89A205B5449E03AC5",
+                            "path":  "src/ReplayMod.UI/SuiteTheme.cs"
+                        },
+                        {
+                            "sha256":  "0D3D93839EA43CC3FFA0BF58753D64496E3780885E159C41B4A96590C1ECD21E",
+                            "path":  "src/ReplayMod.UI/SuiteMenus.cs"
+                        },
+                        {
+                            "sha256":  "30AC20CEA4777CE9B3DC7F207800A24B98E0E781C44C1E3DD02E0B3191F0798F",
+                            "path":  "src/ReplayMod.UI/SuitePointer.cs"
+                        },
+                        {
+                            "sha256":  "45BA929FAB58224AE16DB5066C67D7874F93AD1CCB720281F4833EE9FB8E23B8",
+                            "path":  "src/ReplayMod.UI/NativeReplayMenuEntry.cs"
+                        },
+                        {
+                            "sha256":  "803287F904E857F13429DE4B157B082149AA8A7EA6400C039F620CF1FF66944A",
+                            "path":  "src/ReplayMod.Patches/StudioCursorPatch.cs"
+                        },
+                        {
+                            "sha256":  "AE50633C82B345745EF4F52D7384E08C92A846CE2ACAAE3E8AFE0BBC3A246E85",
+                            "path":  "src/ReplayMod.Patches/UnitCommandPatches.cs"
+                        },
+                        {
+                            "sha256":  "A424CE7E4A72CA4CA04EAB3613A001EFCADF984F928F28255DE559468ABAF031",
+                            "path":  "src/ReplayMod.Patches/ReplayWorldPatches.cs"
+                        },
+                        {
+                            "sha256":  "FA0753B884765F87C201F1467D74258CCB0180B5652B67EDA6FBA4764735E14C",
+                            "path":  "src/ReplayMod.Patches/SpawnerPatch.cs"
+                        },
+                        {
+                            "sha256":  "017D47CCAF6DE9B568E600AE6362E44BBBFC5AA2B3125F3A47C708186CA30508",
+                            "path":  "src/ReplayMod.Patches/UnitPatch.cs"
+                        },
+                        {
+                            "sha256":  "36A377695FFB2E2C668174C5F0980F9BDD6FC8766BB4846CB7A270860D12E1DE",
+                            "path":  "src/ReplayMod.Patches/VaporEffectPatch.cs"
+                        },
+                        {
+                            "sha256":  "BF1E01E85EC56B93F9A1390FEEDB312E436200E745CB57CE307BBC4C4CBA2C06",
+                            "path":  "src/ReplayMod.UI/NativeMenuPlacement.cs"
+                        },
+                        {
+                            "sha256":  "A821742158456D48F63317A0638DC3AB11F9419968A028E16750346DF3D7530B",
+                            "path":  "src/ReplayMod.Patches/UnitRegistryPatch.cs"
+                        },
+                        {
+                            "sha256":  "E6D153DD6318433A9E948A6765BE7D7C94595EA04E5B43E98E5CD187AA8FEE04",
+                            "path":  "src/ReplayMod.Patches/UnityPatches.cs"
+                        },
+                        {
+                            "sha256":  "79E2F5F07A262049F03FCE9D354C05B3C3235ED3F262E83F435B58C5A97134AC",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.ReplayRename.cs"
+                        },
+                        {
+                            "sha256":  "36CA9EB11DF595FFA20271516FA4367066FE1EF818F5AF41375545CB19B97C08",
+                            "path":  "src/ReplayMod/ConfigManager.cs"
+                        },
+                        {
+                            "sha256":  "CAC1DCE369B7CB9ED83163F23F24930ABEF1ED8AA2C123849C34D1292D661B3A",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.Motion.cs"
+                        },
+                        {
+                            "sha256":  "550816D1C0F6C261321DC86F0D06F6742466E674177D54BA0CDACC263E6F45F8",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.ReplayDelete.cs"
+                        },
+                        {
+                            "sha256":  "974D82EB2DCA8384E19AD03D1007C470E2EB64EEA89BCB822FA0E14519D80317",
+                            "path":  "src/ReplayMod/KeyboardShortcutExtensions.cs"
+                        },
+                        {
+                            "sha256":  "26D1495C0DFED7751B44DC25EC5175AE428837CF0754DC49563220A5A2C76F07",
+                            "path":  "src/ReplayMod/PluginInfo.cs"
+                        },
+                        {
+                            "sha256":  "2A308007D62387F8CF28192A852D40714315F213EF40EACAB66F1F9E050B4645",
+                            "path":  "src/ReplayMod/ReplayRuntimeHost.cs"
+                        },
+                        {
+                            "sha256":  "310C2AF01B1C77C28476FF060BEB49C049855203487E41A66CE810D2647A3197",
+                            "path":  "src/ReplayMod/MainMenu.cs"
+                        },
+                        {
+                            "sha256":  "F4FAA71F90D723F7D8F35C18AAF9EAEABBD85D3241E5329557114FFD19AA7B5D",
+                            "path":  "src/ReplayMod/Plugin.cs"
+                        },
+                        {
+                            "sha256":  "3EBFAB161BD9F07C271B6A52F0EAA69B289E60CC2485438353DF227339E97E9E",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.Lights.cs"
+                        },
+                        {
+                            "sha256":  "38E779BE2378D233CCF46265E443C58CAA07801EDA3A252FCA66AE20143E1CC7",
+                            "path":  "src/ReplayMod.UI/TimelineMarkers.cs"
+                        },
+                        {
+                            "sha256":  "22D7E0DC641F700E07FF1A85C7FC656DEF28AB4F7F109F674DBADD516BBAE072",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.ActorIdentity.cs"
+                        },
+                        {
+                            "sha256":  "00B1E833068842B9394F2D1B365966CAAA22AA82DBF13BEC697C7B183F4ED71D",
+                            "path":  "src/ReplayMod.UI/SuiteWidgets.cs"
+                        },
+                        {
+                            "sha256":  "76E64C74E5B8F2B0D54DDEE71F5C4B6A2B5945FAD27E7413D0B7E5428616ADE9",
+                            "path":  "src/ReplayMod.UI/TimelineMarkerGraphic.cs"
+                        },
+                        {
+                            "sha256":  "4A57D6A123D5872FAAF09D7B08EC73F60BE21B492448C3C94586B83C436A8F12",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.AircraftLightControls.cs"
+                        },
+                        {
+                            "sha256":  "B2430D3DEEC25A469A32E1372DE7211D528FF232F08F7875840E511EA6E146DC",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.cs"
+                        },
+                        {
+                            "sha256":  "51701B9F8E3C3410AB04AC0FF06B9ABE2DAA854896A5B592CCDE4E00BD6E2436",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.Framing.cs"
+                        },
+                        {
+                            "sha256":  "BCAEF436C09D9C485A5A8F91BFCB222C00908DC777951B79B6F28B5E12F5E1D8",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.Appearance.cs"
+                        },
+                        {
+                            "sha256":  "028A5683C283A1E303302FF40CDF73253EE8C78E81B12A5969DEDAD73A680E56",
+                            "path":  "src/ReplayMod.UI/TrailerSuiteUi.CockpitSeats.cs"
+                        },
+                        {
+                            "sha256":  "CFA8A06E59BB3554A057A1A22AA3427E72CB96931C48674C713364328C32A25A",
+                            "path":  "src/ReplayMod.Patches/CountermeasurePatches.cs"
+                        },
+                        {
+                            "sha256":  "1F5B29A5594D926EC6322DEE2C57E2D6D861598FFE2343E8C4A803D1D482D88C",
+                            "path":  "src/ReplayMod.Patches/DatumPatch.cs"
+                        },
+                        {
+                            "sha256":  "E317EE653B0C7011579B0E31E15DD6900190C033393B176C20D0D630D0E638F0",
+                            "path":  "src/ReplayMod.Patches/AircraftPatch.cs"
+                        },
+                        {
+                            "sha256":  "D3AF1FA522B88C89C34B5991DFDCF3DDCC9F98F9780AC775A973677409DA3B56",
+                            "path":  "src/ReplayMod.Patches/BuildingPatch.cs"
+                        },
+                        {
+                            "sha256":  "EEB2219B3CAAB1A05D3BEF55C9620689EB38734B705AD0968E651E3EA6934781",
+                            "path":  "src/ReplayMod.Patches/GameplayUIPatch.cs"
+                        },
+                        {
+                            "sha256":  "024DD028A193735B6CB597D6E5148C47BCD2E5A76F0FD3465673A063DB73ED48",
+                            "path":  "src/ReplayMod.Patches/NativePlaybackControlsPatch.cs"
+                        },
+                        {
+                            "sha256":  "17560010538825830510834E2E8BD43549DC4BE463D27864825CBA05F90DAAE3",
+                            "path":  "src/ReplayMod.Patches/NetworkManagerNuclearOptionPatch.cs"
+                        },
+                        {
+                            "sha256":  "1C3BFF086492488CC3369AF703AE79218D2258EA8CF4CC1F1A03D642835E1ABD",
+                            "path":  "src/ReplayMod.Patches/MissilePatch.cs"
+                        },
+                        {
+                            "sha256":  "F7EA4C298A28B772103FC19B46994FC3E8927FEF7DCF9871246C79BDFD2646B4",
+                            "path":  "src/ReplayMod.Patches/NativeCameraOwnershipPatch.cs"
+                        },
+                        {
+                            "sha256":  "CF6F0AAD0F19B2E20ACF33ABE416E968D856566113132DFF153F1A5C65D4F7E7",
+                            "path":  "src/ReplayMod.Patches.WeaponPatches/WeaponStationPatch.cs"
+                        },
+                        {
+                            "sha256":  "B0E6F44CF9BD411EE4BB55F9F26DFC6F0FD6814662B804779C7D112FD62285B8",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotTaxiStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "7144FBC18B977CCB6F10F093B3CD806ACCCC8D3E60F4E6280E20A17682389536",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/PathfinderPatches.cs"
+                        },
+                        {
+                            "sha256":  "D891937EDF60608516B6F23634DB3BD357267B487FFE9B0C6942BF1C0EAC93DA",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotShortLandingStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "A92E0EB124665C62587BBBC8A68B220C7B4EA6FA30C342B00BE58D6C3B5E76AD",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotTakeoffStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "788B5C5E97F50FECADBFFD653384A6A276862363E176D8B2E735A51129956243",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/PilotParkedStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "8C4D75753203A84A29250F3F0406D615BB8F1CBEEEE8822DF55F94D814664246",
+                            "path":  "src/ReplayMod.Patches.WeaponPatches/TurretPatch.cs"
+                        },
+                        {
+                            "sha256":  "53950CA0314E6D53CD4CA43C31FE35BD611F58B285695163217E9953816795A6",
+                            "path":  "src/ReplayMod.Patches.WeaponPatches/WeaponManagerPatch.cs"
+                        },
+                        {
+                            "sha256":  "9202B855586AABF159C182B253ABE67EE14E8EC5892B39F9545553F95B14FD75",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/PilotPatches.cs"
+                        },
+                        {
+                            "sha256":  "82E12AC7AE9EF9CD761A20813E1C56C6B755E544D71BCBA7825AE6F349137DEC",
+                            "path":  "src/ReplayMod.Patches.AI_Patches/PilotPlayerStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "43E76F8C6E553A0E040C114F64F055286780EC43BE19C1E6C30E8A8905821F3F",
+                            "path":  "src/ReplayMod.Patches/ReplayJoinMenuWaitPatch.cs"
+                        },
+                        {
+                            "sha256":  "70E56C2EA7EDE3CDCC8AFAEA9534DA24FFD52F0ABF5FB5F920BBC74A12D90BE9",
+                            "path":  "src/ReplayMod.Patches/ReplayNavMaterialCleanup.cs"
+                        },
+                        {
+                            "sha256":  "2E5B12410677CA64A5EE3714063C72314BD62CBCED4F3B91CD314D543DAE9FB8",
+                            "path":  "src/ReplayMod.Patches/ReplayGunShotPatch.cs"
+                        },
+                        {
+                            "sha256":  "97FA68DF2FA63C11B50100BE33E5BF99F8539ADAE75D650A1F1BE38D843AA2A2",
+                            "path":  "src/ReplayMod.Patches/ReplayInteriorPresentationPatches.cs"
+                        },
+                        {
+                            "sha256":  "A5F74DCDFD0D3E425B2B8ECB5C2B8F84AB6DAB1749832C6A5E171BD1AD270E0A",
+                            "path":  "src/ReplayMod.Patches/ReplayPhysicsContinuationLifetime.cs"
+                        },
+                        {
+                            "sha256":  "B93CC37BD5FA6ED6E18DF6680EAA72A586B05CD5D91403EA4A0B10C00B4EC33C",
+                            "path":  "src/ReplayMod.Patches/ReplayStatePatches.cs"
+                        },
+                        {
+                            "sha256":  "B9216769BC3EC90507B28F54329B8999F99EBA64FD99F273A3754909169B54D5",
+                            "path":  "src/ReplayMod.Patches/ReplayVfxPatches.cs"
+                        },
+                        {
+                            "sha256":  "DAF2029F4BE3D19686C6B4781C5AE7B03C94A5A3C55E5761A09B7DAF65A0CC45",
+                            "path":  "src/ReplayMod.Patches/ReplayPilotSetupLifetimePatch.cs"
+                        },
+                        {
+                            "sha256":  "A2E4AA139C5C2ED9FAF14FEA83E79CD05526F307939208B53588936419EA754D",
+                            "path":  "src/ReplayMod.Patches/ReplaySceneDelayCancellationPatch.cs"
+                        },
+                        {
+                            "sha256":  "6C794F8A9ACAE4A27A1CB2012D1C20B28BAB3EB5094615C69575DC028C00D63C",
+                            "path":  "src/ReplayMod.Patches/ReplayFuelFlamePatches.cs"
+                        },
+                        {
+                            "sha256":  "6C51E502FAD2B79AA7BCF3BEE846C9E9FFDE23D7A12254749ABE4FFB30ACE838",
+                            "path":  "src/ReplayMod.Patches/ReplayAircraftVisualPatches.cs"
+                        },
+                        {
+                            "sha256":  "64015A55E796814BEFBDD9D97A51792E2A2F13AE7BB1888C8F153120E5683883",
+                            "path":  "src/ReplayMod.Patches/ReplayCameraCollisionPatch.cs"
+                        },
+                        {
+                            "sha256":  "73F553E8880D119BF65F4326CFBEADF992A528DD03BCF35946E5C8D036BC2286",
+                            "path":  "src/ReplayMod.Patches/ReplayAircraftLifecyclePatches.cs"
+                        },
+                        {
+                            "sha256":  "65FC1D0E57E38FBB590184FC73E791E00B8796D05ECB21DF2B602DD0265D71C6",
+                            "path":  "src/ReplayMod.Patches/ReplayAircraftLightOverridePatch.cs"
+                        },
+                        {
+                            "sha256":  "05180F7739CA7FF3FF33514255B80230599D4C93A34EEEAACDDF8045C08CCF6C",
+                            "path":  "src/ReplayMod.Patches/ReplayCargoParachutePatch.cs"
+                        },
+                        {
+                            "sha256":  "A29933676D9FCB7A42A4BA2DC3FEB35FA6B589D693CA360701788B4CEE8B94B6",
+                            "path":  "src/ReplayMod.Patches/ReplayDetailRenderOrder.cs"
+                        },
+                        {
+                            "sha256":  "D3F1D08AF824440DF860A744ED871599CEA80CE0A0743B1B94E637C1162E09B7",
+                            "path":  "src/ReplayMod.Patches/ReplayEngineAudioStatePatch.cs"
+                        },
+                        {
+                            "sha256":  "C9E03F5FC02DDB3924A98BD6E1185B9F1F3646D82815AD71070C843CF0998F05",
+                            "path":  "src/ReplayMod.Patches/ReplayCloudParticleClockPatch.cs"
+                        },
+                        {
+                            "sha256":  "20712631AE4D2DC30153510D5DD8B7E42767491481C06899DF162D595F952E6F",
+                            "path":  "src/ReplayMod.Patches/ReplayDamageParticleClockPatches.cs"
+                        },
+                        {
+                            "sha256":  "14497ABFD9CED25DCF8D038530D079CA3EF104D6C09D8205A1FBB523454403A4",
+                            "path":  "src/ReplayMod.Core/ReplayCloudClockState.cs"
+                        },
+                        {
+                            "sha256":  "51437902104EE329F61B7E20334B29C4B628FDCEC80C184BE345E3309862543D",
+                            "path":  "src/ReplayMod.Core/ReplayCloudParticleClock.cs"
+                        },
+                        {
+                            "sha256":  "9DF979654C6E1121970BE725C343CE1BDB887F6B1BF5EBD85024899E261FD07A",
+                            "path":  "src/ReplayMod.Core/ReplayCloseCameraState.cs"
+                        },
+                        {
+                            "sha256":  "B580A4B0E219E53B79D7E20B794E6C9AAA52CC72E675ADAD1864EAFE2A3B3BB6",
+                            "path":  "src/ReplayMod.Core/ReplayCloseCameraVisibility.cs"
+                        },
+                        {
+                            "sha256":  "4805236F001735DD2A8866B9844C45CAB104DDCA4316599F2916129EF4931A9B",
+                            "path":  "src/ReplayMod.Core/ReplayCockpitFlightScreens.cs"
+                        },
+                        {
+                            "sha256":  "1A5654C94C484996DA9A443196286BDC45A12939353BB79B336DA0FBF6EB311A",
+                            "path":  "src/ReplayMod.Core/ReplayCountermeasureState.cs"
+                        },
+                        {
+                            "sha256":  "B951AEA2029B6DA5ED5E30E571367131BF41C16725CDAAE1183E7CA4C8EC75C5",
+                            "path":  "src/ReplayMod.Core/ReplayCountermeasureVisual.cs"
+                        },
+                        {
+                            "sha256":  "755A73EF7B9B4C268EC856D210C570E74E96184A2C6BDF8E59F74A4D4A21BE04",
+                            "path":  "src/ReplayMod.Core/ReplayCockpitSeats.cs"
+                        },
+                        {
+                            "sha256":  "7FF47087A26CAC885CA2DAAD0F8247D53A56099BB6FFB1A2B6B738DF3373EEE4",
+                            "path":  "src/ReplayMod.Core/ReplayCountermeasureIdentity.cs"
+                        },
+                        {
+                            "sha256":  "9C2CC23FD579AEF3BCAF8C204FAD72B9DB67BF181B2C2E256A99D501215B58E9",
+                            "path":  "src/ReplayMod.Core/ReplayCargoParachutes.cs"
+                        },
+                        {
+                            "sha256":  "6CFE502EA3786CE48E26375EA5A058B1E1979C1BEE9259968F821F7CDDF074D6",
+                            "path":  "src/ReplayMod.Core/ReplayAircraftLights.cs"
+                        },
+                        {
+                            "sha256":  "435D712D783D352E8E2011E532AA8E410DF4C2F74DF782BEF26C72231550D8BD",
+                            "path":  "src/ReplayMod.Core/ReplayAircraftVisualLatePass.cs"
+                        },
+                        {
+                            "sha256":  "964C8E82B1A15E24F16CD815FADDDABBD9920B258A47A92E9D2F4ADA9DE17CFB",
+                            "path":  "src/ReplayMod.Core/RecoverableReplayWriter.cs"
+                        },
+                        {
+                            "sha256":  "E2C296FFC92294999EE859CCD31876870D2904C5EE7C11A8FBB0722015F94458",
+                            "path":  "src/ReplayMod.Core/ReplayActorRegistry.cs"
+                        },
+                        {
+                            "sha256":  "768038BAE46AF95C1840618D32227548A0157E6E9E6238B11C51D03B7B560B69",
+                            "path":  "src/ReplayMod.Core/ReplayAircraftVisuals.cs"
+                        },
+                        {
+                            "sha256":  "482414593CB76119FBBB7B897EC18FA4FCF719711FD805072F7BAEEA685EA390",
+                            "path":  "src/ReplayMod.Core/ReplayBulletLifetime.cs"
+                        },
+                        {
+                            "sha256":  "14378465D8F6E6F8411F06DBBCDA1E439640D570D81A91B469F489207B951721",
+                            "path":  "src/ReplayMod.Core/ReplayCargoMounts.cs"
+                        },
+                        {
+                            "sha256":  "0D8C1ED350CEF64D87E2BB896AC06D85CDFF9B8C45C72C8ED30CFAB9F3915EC6",
+                            "path":  "src/ReplayMod.Core/ReplayBoosterState.cs"
+                        },
+                        {
+                            "sha256":  "5B9B2A4DA0895D504D66666B20BAC7673F990A404D3263BB7A8D913F2EA7FA95",
+                            "path":  "src/ReplayMod.Core/ReplayBuildingPresentation.cs"
+                        },
+                        {
+                            "sha256":  "86E5E03CC243655020F72D84AE3CCC53BD1C74C59FA244AAC5F329990BFF3CBC",
+                            "path":  "src/ReplayMod.Core/ReplayGunIdentity.cs"
+                        },
+                        {
+                            "sha256":  "D16F74C06F67406D8A39ADAC3CA3A5657EF3B26185A5410B52DB3969601BDD21",
+                            "path":  "src/ReplayMod.Core/ReplayGunSpin.cs"
+                        },
+                        {
+                            "sha256":  "AF920276BB76D278BBF93C8B458C6D774E13376D17A9B03B9D660954F8195727",
+                            "path":  "src/ReplayMod.Core/ReplayGunAudioPlayback.cs"
+                        },
+                        {
+                            "sha256":  "F746D10B36E23490F18A169E812593234DC1AF7A052C1428CCC593E21E304A5F",
+                            "path":  "src/ReplayMod.Core/ReplayGunBurstState.cs"
+                        },
+                        {
+                            "sha256":  "ED417E7BE307CE54B4F978EF175D6F1200111CC4A72E08199BF44C1FEBB0A8D2",
+                            "path":  "src/ReplayMod.Core/ReplayGunSpinState.cs"
+                        },
+                        {
+                            "sha256":  "8F8E8B11929A4E4F8443F84936FDD20E6E22B7C547701843E71C76C6D31FECFC",
+                            "path":  "src/ReplayMod.Core/ReplayInteriorVisibilityState.cs"
+                        },
+                        {
+                            "sha256":  "A3B1EBA6E2F5A352FE498DAE948C048F4895D4E315576C9D3B86111E940E40E9",
+                            "path":  "src/ReplayMod.Core/ReplayManager.cs"
+                        },
+                        {
+                            "sha256":  "4B551026DE3771C80DF574C56DBE63FC6DC6D287DE5CE2A19566645AC1CC76C5",
+                            "path":  "src/ReplayMod.Core/ReplayIntegrityCheck.cs"
+                        },
+                        {
+                            "sha256":  "55E1A997F7CE4F6D7D51D30323BB7F3FB53FCE4C08D020F09FA9971CE48BD31E",
+                            "path":  "src/ReplayMod.Core/ReplayInteriorPresentation.cs"
+                        },
+                        {
+                            "sha256":  "9BA5299D9EC1711118502C11ED580E8804585A4B97E2B1DE1E1634D81C83BE11",
+                            "path":  "src/ReplayMod.Core/ReplayFuelFlameVisual.cs"
+                        },
+                        {
+                            "sha256":  "FA40F3AC261AEFE4BE33A2156063A59BCB0D1DBD53A3E22FAD147A8CAD7CE646",
+                            "path":  "src/ReplayMod.Core/ReplayEngineTimeline.cs"
+                        },
+                        {
+                            "sha256":  "5C23B69B422CFC713957B123749483C47ABEDA18136DE925404FB8AC099158C2",
+                            "path":  "src/ReplayMod.Core/ReplayFileDelete.cs"
+                        },
+                        {
+                            "sha256":  "764F310F9822AB80551C98C08289736ABB9E21497576949A78525429487C7581",
+                            "path":  "src/ReplayMod.Core/ReplayDamageParticleMotion.cs"
+                        },
+                        {
+                            "sha256":  "EC646E65388FAB3075FF49EFF0D41CE332ACF986F4511515ACF11386AFEBA7C8",
+                            "path":  "src/ReplayMod.Core/ReplayDamageStatePolicy.cs"
+                        },
+                        {
+                            "sha256":  "C5DCE31A9E9167B36A8AE968DC008E2A7DE68666F9B565CBFED34A3C61DBC975",
+                            "path":  "src/ReplayMod.Core/ReplayFileRename.cs"
+                        },
+                        {
+                            "sha256":  "816A12559A01BBFEC0209FB51D7B8BD977D486D8E57434C43BCACF252B4900C6",
+                            "path":  "src/ReplayMod.Core/ReplayFrameReader.cs"
+                        },
+                        {
+                            "sha256":  "6AA0C69EC99209869C3736B516B7B1D3A2C222B34E0562B1CDA8C11B31879D48",
+                            "path":  "src/ReplayMod.Core/ReplayFuelFlameState.cs"
+                        },
+                        {
+                            "sha256":  "6A7E9C065CFEE177ED2EDE12C4728299084B30B999C85CCFDCDB847C4E4A8051",
+                            "path":  "src/ReplayMod.Core/ReplayFileWriter.cs"
+                        },
+                        {
+                            "sha256":  "B6CA512A6CF4C58F6A8AFB46E57B52E747F69DA92E61C32D7D3BA21A7B371B48",
+                            "path":  "src/ReplayMod.Core/ReplayFlightInstrumentDisplay.cs"
+                        },
+                        {
+                            "sha256":  "4DA3D7E8B72CD833A73E32D7DE2E2F2E74391EF71C029B190A546A5F29EB30B1",
+                            "path":  "src/ReplayMod.Core/CargoParachuteTimeline.cs"
+                        },
+                        {
+                            "sha256":  "E27A9A992A9F837188E0E074692668E6B52E20B898832BC61CC5C25A62A6FDDA",
+                            "path":  "src/ReplayMod.Core/NativeCameraRefreshScope.cs"
+                        },
+                        {
+                            "sha256":  "3C9F39967CD062ACA9FE9688E888B70569584645CD8718A7C5B41A9EB814331E",
+                            "path":  "src/ReplayMod.Core/BoundedEventBuffer.cs"
+                        },
+                        {
+                            "sha256":  "9D9CC8CA7A51B696C0AAB047BE076EA9584E654155333BD9EC2839A67F15F6FF",
+                            "path":  "src/ReplayMod.Core/CameraActorLifetimeIndex.cs"
+                        },
+                        {
+                            "sha256":  "63DDCE3AF525395EB8739163237D0C1F0E262D148DB7582EB53909A6FE76B37A",
+                            "path":  "src/ReplayMod.Core/PilotEyeTimeline.cs"
+                        },
+                        {
+                            "sha256":  "050F4A9C771A0761B67EFF42E24F17AA3C051A31B5FA677547F999CD4421077E",
+                            "path":  "src/ReplayMod.Core/Player.ActorIdentity.cs"
+                        },
+                        {
+                            "sha256":  "6E69709BB7EEF8E32B2BC668F8D3F7D004FCAC9F98AB3E58A834F606203C6274",
+                            "path":  "src/ReplayMod.Core/Player.CameraLifetimes.cs"
+                        },
+                        {
+                            "sha256":  "8C90C186C0C18CA2FACC01EB10C66DE2619A0E0BB6AB41989EDCEA5DE6BF68F9",
+                            "path":  "src/ReplayMod.Core/PlaybackControlState.cs"
+                        },
+                        {
+                            "sha256":  "2AC05CEB53EF3636483A080B5D92F0DB9F9419CA9B7A13DE13B85FECC92613FB",
+                            "path":  "src/ReplayMod.Core/PlaybackReadiness.cs"
+                        },
+                        {
+                            "sha256":  "69801D24173AE01B72DC5160CEE15C2C0E6615D653330934C101660439A23535",
+                            "path":  "src/ReplayMod.Camera/WaypointEditMenu.cs"
+                        },
+                        {
+                            "sha256":  "258A0AD1E2F04553A66AEE041450B36D7E4874CB3690CF1B56C3ADB4374ADBAC",
+                            "path":  "src/ReplayMod.Camera/CameraManager.cs"
+                        },
+                        {
+                            "sha256":  "C4133F62F4EF3EB3F489171C2007216A4464F645F895A5C616941D40B7CAA4E7",
+                            "path":  "src/ReplayMod.Camera/CameraPreviewVisibility.cs"
+                        },
+                        {
+                            "sha256":  "A880EB9A7A4E7E77BFB88FAAC46E528B3EA77C1A7C7B1143D4E048C23204C754",
+                            "path":  "src/ModStates.cs"
+                        },
+                        {
+                            "sha256":  "AFF6DA812A81A25D7AA41442EA694A03AB2FF87EF1D1B26475C1D55E7AB0C325",
+                            "path":  "src/Properties/AssemblyInfo.cs"
+                        },
+                        {
+                            "sha256":  "BC23A6139F13E63264610E413D76E702207931AB09580DB09D7823D961583442",
+                            "path":  "src/ReplayMod.Camera/CameraWaypoint.cs"
+                        },
+                        {
+                            "sha256":  "CB25219A14952E9E38EEC91955F08FD6F4CEA68C86876F7200E614F4D5FC6309",
+                            "path":  "src/ReplayMod.Camera/SplineSegmentSave.cs"
+                        },
+                        {
+                            "sha256":  "143ABC3405E8D69BCE7E02BE1C8F2FDF77E455D1CD39B7878332DF99A4E7C91F",
+                            "path":  "src/ReplayMod.Camera/VisualWaypoints.cs"
+                        },
+                        {
+                            "sha256":  "FB18A549B185ACB998AC85EDC1D5ED94610CF428E1AD6F5958ED2E5A19323A2A",
+                            "path":  "src/ReplayMod.Camera/ReplayCameraPreview.cs"
+                        },
+                        {
+                            "sha256":  "D436E8524B413AA9289212ADE9D3EF45ABD5C009B7F203856475DFBFFB36D7EE",
+                            "path":  "src/ReplayMod.Camera/SplineSegment.cs"
+                        },
+                        {
+                            "sha256":  "56416BF18588A80A1D0E78865435249A154597B57071162E72F86534ED02BC0B",
+                            "path":  "src/ReplayMod.Core/Recorder.FuelFlames.cs"
+                        },
+                        {
+                            "sha256":  "9C9D9CB1231A277A809B52B4D1250D92E564EEADFBBC2FA01946988F1A5C340E",
+                            "path":  "src/ReplayMod.Core/Recorder.Guns.cs"
+                        },
+                        {
+                            "sha256":  "F0110402B08A16DDD11B10514FF85D146CA493D7DDD001DBE607C5CDC7799B68",
+                            "path":  "src/ReplayMod.Core/Recorder.cs"
+                        },
+                        {
+                            "sha256":  "05CB1B9B01A038057ECCC051D208AA50F76C6C09D59D0F1A547E22A42E5DDA83",
+                            "path":  "src/ReplayMod.Core/Recorder.EjectionEyes.cs"
+                        },
+                        {
+                            "sha256":  "DFBA8292B002DFFBF1AADC04B4B7A95EF32FBC7B8DDB2B66710114AC0670D826",
+                            "path":  "src/ReplayMod.Core/Recorder.Lighting.cs"
+                        },
+                        {
+                            "sha256":  "C5191FA3E3FDB25B6764FC6F11CB8F93C2792529C9B1AE254184E055D388A32B",
+                            "path":  "src/ReplayMod.Core/Recorder.Vfx.cs"
+                        },
+                        {
+                            "sha256":  "8C7F4E78CEBDF1D25453F417B3F165ED8D110FD91940E98DF562B1634A305780",
+                            "path":  "src/ReplayMod.Core/Recorder.World.cs"
+                        },
+                        {
+                            "sha256":  "703CD0126AA6BB0F4C2201171F7B8C67D39D3A515A88C6EB0B2FAF21EC5A25DF",
+                            "path":  "src/ReplayMod.Core/Recorder.MissileMotion.cs"
+                        },
+                        {
+                            "sha256":  "4716DFA4408B4586BE8FC082800F7EA5A9B64E17DB0F1FEE7F49A961A8BA8B10",
+                            "path":  "src/ReplayMod.Core/Recorder.MissileMounts.cs"
+                        },
+                        {
+                            "sha256":  "B1515FC26F19D59CB04261DE9490B73263D9A874628EF1BC5AA70B12D1A23497",
+                            "path":  "src/ReplayMod.Core/Recorder.Countermeasures.cs"
+                        },
+                        {
+                            "sha256":  "FE9D0702C0D7A38BE776406C359BA30916278C43E9AD8CE7F880108E8766D09B",
+                            "path":  "src/ReplayMod.Core/Player.RecordedPose.cs"
+                        },
+                        {
+                            "sha256":  "04EF06CCC4E97604DBF01B7204EC67C5C14D2EFA74DE0210AC1D58FE59971B75",
+                            "path":  "src/ReplayMod.Core/Recorder.ActorIdentity.cs"
+                        },
+                        {
+                            "sha256":  "126324876267F4BEA7C057449C987B22446A3233485B03B75C9894A20DA6A707",
+                            "path":  "src/ReplayMod.Core/Player.cs"
+                        },
+                        {
+                            "sha256":  "3477EF2E0A7345DE26823C638861A1BDC297880C7EF7D6F38AA62AC8EA2644E5",
+                            "path":  "src/ReplayMod.Core/Player.Lighting.cs"
+                        },
+                        {
+                            "sha256":  "420086AB67ABE195C97D9CBADA97A5B1169D88E77E6538B4C4CB8C4074D92E35",
+                            "path":  "src/ReplayMod.Core/Recorder.AircraftLifecycle.cs"
+                        },
+                        {
+                            "sha256":  "E17330D7F609B6AB042382BD69C7A74F918654014F76AB1A9A5CE85FD4F74B37",
+                            "path":  "src/ReplayMod.Core/Recorder.Cargo.cs"
+                        },
+                        {
+                            "sha256":  "D15F32D30F86ED2D625CDF6964A98A74927CF8CAFCE1E162B9E025E0E5ED59E3",
+                            "path":  "src/ReplayMod.Core/Recorder.CargoParachutes.cs"
+                        },
+                        {
+                            "sha256":  "FFCDEC59B5B64EE89E46E6BE3E056598FB3A979E19367FCB1E96551DE7D9202E",
+                            "path":  "src/ReplayMod.Core/Recorder.AircraftVisuals.cs"
+                        },
+                        {
+                            "sha256":  "6466094741F98107D1F27C3BFD91F78012A5106829061D8B92FD290138DDF3B9",
+                            "path":  "src/ReplayMod.Core/Recorder.Buildings.cs"
+                        },
+                        {
+                            "sha256":  "D4FFAA0A19520525EC620D7C9317E03FBBC159BD5947E3A26BF4BFB7113E75D0",
+                            "path":  "src/ReplayMod.Core/ReplayMapIdentity.cs"
+                        },
+                        {
+                            "sha256":  "F4FFF6E604318F8E4817EE7FCA1B6E27CAA8EE043322E1F81EB23B2847D6F15D",
+                            "path":  "src/ReplayMod.Data/BuildingStateSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "EB10ECEE9FB8118AECB141DC77378EF9A8EE0063B0559F6E39FB317839CD3983",
+                            "path":  "src/ReplayMod.Data/CountermeasureSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "DE5F5E2F008D418A86CEE29A5E4319F2BF5367877C726B4F2F6A190B0F83B696",
+                            "path":  "src/ReplayMod.Data/AircraftPartMotionSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "196B17B583D1924E61E91BAAFA5FE0D984B209CB6A22198CE2765E41BC818129",
+                            "path":  "src/ReplayMod.Data/AircraftVisualSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "82AC773070A71BE441E28457E17FA381D9D9EB91BC4F3B5CB8B0E3130CF176BA",
+                            "path":  "src/ReplayMod.Data/FuelFlameSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "9EE5A27756F032BE14074F6B3756743641F69F87E49DA7EA3D1035425880AEEB",
+                            "path":  "src/ReplayMod.Data/Inputs.cs"
+                        },
+                        {
+                            "sha256":  "AA0D7A379D5B6B3888FC9427B78371FBB5D5851FC95CF0F1FA7DBE7E3761DBA7",
+                            "path":  "src/ReplayMod.Data/PositionSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "FADF8E34E5F8EFE420F6D2A73FA49F1335791539EE4594BA08D3ADCC40879462",
+                            "path":  "src/ReplayMod.Data/Header.cs"
+                        },
+                        {
+                            "sha256":  "FEEDDB92A67FB2CEF46117109D2D10ADC168883D04A9E72A0D7E6EC545343F5B",
+                            "path":  "src/ReplayMod.Data/Index.cs"
+                        },
+                        {
+                            "sha256":  "D9EBBDF6DFA3D9812D3F0ED8305593B565A51CFF1486C16D6D4AF36BB4BB5BA8",
+                            "path":  "src/ReplayMod.Data/AircraftLightingSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "EF31067056EB472EAB49CAA9FBB17914D473D101CE2B4A71CA2D3804433E1DE3",
+                            "path":  "src/ReplayMod.Core/UnitController.MapBuildings.cs"
+                        },
+                        {
+                            "sha256":  "57BA655B6D7882FCD3B541E2CDC716247D1220A345A58F4C7B70D130643F805A",
+                            "path":  "src/ReplayMod.Core/UnitController.MissileImpact.cs"
+                        },
+                        {
+                            "sha256":  "73B21BD521624C3F2F4E4F23BD548D8637A423AF142E7F70EEAB0734AC42876E",
+                            "path":  "src/ReplayMod.Core/UnitController.Guns.cs"
+                        },
+                        {
+                            "sha256":  "DF49B6B65A710CDACB781421545B2E650C1DFC08CE7D26E9B6C3433356F51962",
+                            "path":  "src/ReplayMod.Core/UnitController.Lighting.cs"
+                        },
+                        {
+                            "sha256":  "5D6DF1B1D652679D77010330686B119857AC5763012CE0A180473B345DE086BA",
+                            "path":  "src/ReplayMod.Core/UnitController.MissileMounts.cs"
+                        },
+                        {
+                            "sha256":  "4F501EEC1F502A860A98660319B065877E0A35DDEB52C33456A570C8930F4DBD",
+                            "path":  "src/ReplayMod.Core/UnitController.World.cs"
+                        },
+                        {
+                            "sha256":  "C7516880FBE085DCF2A3F9E7E344866291F47B5F4A1D11E139224EF4CF092179",
+                            "path":  "src/ReplayMod.Data/ActorIdentitySnapshot.cs"
+                        },
+                        {
+                            "sha256":  "A8FF375FDF4BA34D1D398E659FFE8D1F101E778BD635FD043E27171BFE305900",
+                            "path":  "src/ReplayMod.Core/UnitController.MotionSmoothing.cs"
+                        },
+                        {
+                            "sha256":  "B9107FF6C78871D9B1136FD04E497C7B2E75B183F033A3C6D68986276A92FC15",
+                            "path":  "src/ReplayMod.Core/UnitController.Vfx.cs"
+                        },
+                        {
+                            "sha256":  "22603953C527417710DCDE5AE57ECD11D5B8C7DFFA31C470629BFCFD7DB7C0C4",
+                            "path":  "src/ReplayMod.Director/ActorCaptionPolicy.cs"
+                        },
+                        {
+                            "sha256":  "A0F7EC1E77DEFAA1BF6335944932F3C7164986F22FF40B9FC417A44613BEFC1B",
+                            "path":  "src/ReplayMod.Director/CameraEventShot.cs"
+                        },
+                        {
+                            "sha256":  "7A804D814115967624CF870386238C6C16F422B3107CAB74C3B1FB4FE4EAE92B",
+                            "path":  "src/ReplayMod.Diagnostics/ReplayDiagnostics.cs"
+                        },
+                        {
+                            "sha256":  "B57111D819E5D3A6EC6D74DCC2D13FED01E0ADA4A6D47749626241FB5B47E2A5",
+                            "path":  "src/ReplayMod.Diagnostics/ReplayStartup.cs"
+                        },
+                        {
+                            "sha256":  "2CF0498D0CC5E3225D19AD5BAF19E71F05AAD9969432BD22046A9AEF5256CB7A",
+                            "path":  "src/ReplayMod.Director/CameraOrientation.cs"
+                        },
+                        {
+                            "sha256":  "EAC57DD5F832211B548AAE9F6C85C142CE466C4EBEA685BA5C96C53198F44ED5",
+                            "path":  "src/ReplayMod.Director/CameraRelativeTracking.cs"
+                        },
+                        {
+                            "sha256":  "5FEBD58229FC20606B0E1A1B43E701D4E337F57E5902FDCF1E2B709089DEF4C7",
+                            "path":  "src/ReplayMod.Director/CameraRollMath.cs"
+                        },
+                        {
+                            "sha256":  "8B9AA782ACC4CE07FCAAA822BE1251C2FD82FE073F891498A133D7BA5A28E2B9",
+                            "path":  "src/ReplayMod.Director/CameraPathSampler.cs"
+                        },
+                        {
+                            "sha256":  "7EE0F671BF5A0D65833D0142A0A0EF73F4EB15C314E943F57E34ADC97962F627",
+                            "path":  "src/ReplayMod.Director/CameraRailState.cs"
+                        },
+                        {
+                            "sha256":  "ECF99ED1D42A6C0B147557BF22D2AB69A55EE5AFF5CBF04C87C63E1397C5C4B0",
+                            "path":  "src/ReplayMod.Diagnostics/ReplayBackgroundControl.cs"
+                        },
+                        {
+                            "sha256":  "9F526BE0EF7C32919130567E41EC0C8ECC1592E63CEE183A2603011D2CE19A35",
+                            "path":  "src/ReplayMod.Data/WorldSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "2309C0B4E720B252BC64DAA11625E0B06D501BF2D9C12EE5A3BF10A391FFDA98",
+                            "path":  "src/ReplayMod.Data/WorldStateSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "F6D0D5A1E70A1160D1184059E3B8DF5C3450456D030D97A5A0F9EDC4F184BBCA",
+                            "path":  "src/ReplayMod.Data/SpawnSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "B1C3E4143E07E8486B4C2E224796AAAF993EFFBECBDF46CBC294DA0AB10D9741",
+                            "path":  "src/ReplayMod.Data/TurretSnapshot.cs"
+                        },
+                        {
+                            "sha256":  "AF49ECBA14E1A55626CFE52EF326E64953D4AEA91A8DEC661BBE82C2F10221C0",
+                            "path":  "src/ReplayMod.Debug.Patches/BulletSimPatch.cs"
+                        },
+                        {
+                            "sha256":  "C25B5ABE649F947E5D57C2948967DD83428ED8D0097556D418926CB8B83906F1",
+                            "path":  "src/ReplayMod.Diagnostics/BackgroundCommand.cs"
+                        },
+                        {
+                            "sha256":  "BC79074A373AB74AAE6210363ACC6A3EE84C2B9E99C663B4C34BA65B49DC1417",
+                            "path":  "src/ReplayMod.Diagnostics/DiagnosticsBundleWriter.cs"
+                        },
+                        {
+                            "sha256":  "E65F8C8F220A1A140594A0CE32106A58975D796B60F31CE069DC46D175C8C09E",
+                            "path":  "src/ReplayMod.Debug/DebugTools.cs"
+                        },
+                        {
+                            "sha256":  "9ECABD624D41A46D7E4B7FEF5C245D4DD29FD854E625850A793364FF4EBCADE9",
+                            "path":  "src/ReplayMod.Debug/Logger.cs"
+                        },
+                        {
+                            "sha256":  "5DE2602367C7C9827875EC7F16B7BDE9045CC356E9511F831664EAB648BA76D0",
+                            "path":  "src/ReplayMod.Core/ReplayRecordingProvenance.cs"
+                        },
+                        {
+                            "sha256":  "58F36C7F8344237F4F6FFFFCB75FE23DC849668859385B2E910292B6EBF0BB5F",
+                            "path":  "src/ReplayMod.Core/ReplayRecordingRecovery.cs"
+                        },
+                        {
+                            "sha256":  "A88B72DDAA01BB19E1A11554046274842CF70365731C742B1CFC1B465C9EA714",
+                            "path":  "src/ReplayMod.Core/ReplayRecordedDamageScope.cs"
+                        },
+                        {
+                            "sha256":  "0093BDD1B2FCCA3293D29E69B4D8F67B7762FD7381AE4088A58BBB2427A19DF8",
+                            "path":  "src/ReplayMod.Core/ReplayRecordingHeader.cs"
+                        },
+                        {
+                            "sha256":  "081F6A86965624B3DDC6E0F77B112BA3E1D98FA81BFF1175C22C97E9D92B781F",
+                            "path":  "src/ReplayMod.Core/ReplayRecordTransport.cs"
+                        },
+                        {
+                            "sha256":  "B4E596465F76590DAD806B617FEB38580F8336A99D7F3F3B3D62086077E32610",
+                            "path":  "src/ReplayMod.Core/ReplaySeekState.cs"
+                        },
+                        {
+                            "sha256":  "AC2913BA4744F784BC92995FF5FE4523101CD461353ED892C8D4F3A11BFCA109",
+                            "path":  "src/ReplayMod.Core/ReplaySpawnPolicy.cs"
+                        },
+                        {
+                            "sha256":  "14246987841BDE2A000567B237494649E4760D9230299FFC8A2574C1CF1F792D",
+                            "path":  "src/ReplayMod.Core/ReplayRotorSpeedPolicy.cs"
+                        },
+                        {
+                            "sha256":  "01DBDAB23E9EEFF9C4F9D57937EC2C6502F635288F3ACDCB63A6367B1A4A69AA",
+                            "path":  "src/ReplayMod.Core/ReplayRuntime.cs"
+                        },
+                        {
+                            "sha256":  "E1DA51AC69BB001B687E52C2CFED721A0A5809BC00E43E91FC767E43E1ACDE68",
+                            "path":  "src/ReplayMod.Core/ReplayPropAudioPolicy.cs"
+                        },
+                        {
+                            "sha256":  "B00242E41F06EAEDF0E8F04B67B5AACB1E019A347AC870F5EFCEF2557B30DC28",
+                            "path":  "src/ReplayMod.Core/ReplayMissileMounts.cs"
+                        },
+                        {
+                            "sha256":  "6B5028EE59D7D2CEA22D7788F8C9C68C692C42FC6E8F093F14D33DEF0E40D68C",
+                            "path":  "src/ReplayMod.Core/ReplayMotionSmoothing.cs"
+                        },
+                        {
+                            "sha256":  "BADE1CDE5DA30438A95D46870E6B70452586C400F7E9150B66B4F90940ABA3BE",
+                            "path":  "src/ReplayMod.Core/ReplayMapPlayback.cs"
+                        },
+                        {
+                            "sha256":  "5E94EB19B03E844ABBC048CECF6BEA1CDA0FA288DCE66B6C53976C357911185B",
+                            "path":  "src/ReplayMod.Core/ReplayMapPolicy.cs"
+                        },
+                        {
+                            "sha256":  "D003FFAFB26715D3DE4B87D155285D30199A17B872157BB0A369FF60077BDD9A",
+                            "path":  "src/ReplayMod.Core/ReplayNavMaterialPolicy.cs"
+                        },
+                        {
+                            "sha256":  "6DB8C54A57D943A85E3072CFB18F94ED5515975E241EDA4F3C79FB76CE45E370",
+                            "path":  "src/ReplayMod.Core/ReplayPartIndex.cs"
+                        },
+                        {
+                            "sha256":  "CC9B3349EC88AF0B789CF6B3C70E2275DA8C54B3A15D9D9FEDA7E5B32D931C33",
+                            "path":  "src/ReplayMod.Core/ReplayPoseInterpolation.cs"
+                        },
+                        {
+                            "sha256":  "1F1FC12342C4CC390D7C5F12127E35A57AB37982431AF9E6B6B0437526A0E673",
+                            "path":  "src/ReplayMod.Core/ReplayOperationBarrier.cs"
+                        },
+                        {
+                            "sha256":  "CC63209925E94ACC4A5729A2EE66CD44BF6F6795DFB3DD2536D6AB75FA37F47F",
+                            "path":  "src/ReplayMod.Core/ReplayPartHealthPresentation.cs"
+                        },
+                        {
+                            "sha256":  "242065C824655304D81C1E31F0FFDAED09994B4DE1AC9850E4EE79BB545511E5",
+                            "path":  "src/ReplayMod.Core/UnitController.AircraftVisuals.cs"
+                        },
+                        {
+                            "sha256":  "7461631B4FC6A256F0B548E1F2F73AB9C44772312D5D5A9D96ABD3A3045B3DBB",
+                            "path":  "src/ReplayMod.Core/UnitController.Cargo.cs"
+                        },
+                        {
+                            "sha256":  "B9ECA8AB3B3EE420BD930476BD53725F13DA0EB66EB334152B450733534DE005",
+                            "path":  "src/ReplayMod.Core/UnitController.ActorIdentity.cs"
+                        },
+                        {
+                            "sha256":  "ACC1C22E6357E3A5FF616EB8EF896942DBE97A343F925C5339BA67CB5CB2FEF6",
+                            "path":  "src/ReplayMod.Core/UnitController.AircraftLifecycle.cs"
+                        },
+                        {
+                            "sha256":  "C0F264DCD1F1CA9FF1E25151B7872F7D0AC1CED17E8FC86C4D425B7CE5940A01",
+                            "path":  "src/ReplayMod.Core/UnitController.CargoParachutes.cs"
+                        },
+                        {
+                            "sha256":  "1C139A16F46DE1D8899246FFD9D129053EB8A6DD63CEE60E4C79FED4ACDF40DE",
+                            "path":  "src/ReplayMod.Core/UnitController.EjectionEyes.cs"
+                        },
+                        {
+                            "sha256":  "4D75DBD6B8E4EFECCC448050E67CB1BAD73CB42E7C00630AA34956CB18C193A5",
+                            "path":  "src/ReplayMod.Core/UnitController.FuelFlames.cs"
+                        },
+                        {
+                            "sha256":  "8A7FBFA9650E381CBA82AEEEDCE78C72C37E22257B53A1583747CEC26466580C",
+                            "path":  "src/ReplayMod.Core/UnitController.Countermeasures.cs"
+                        },
+                        {
+                            "sha256":  "209DB67FD3CBF118A1AF2EDCF7A42B5FEEF26790004D43127B3E8A8CA4D34BD5",
+                            "path":  "src/ReplayMod.Core/UnitController.cs"
+                        },
+                        {
+                            "sha256":  "FA2B6474CC37B19BAA00DB67846C62517FF346A5F730BA8C6A0BB7FB1A29D7F4",
+                            "path":  "src/ReplayMod.Core/SnapshotHistory.cs"
+                        },
+                        {
+                            "sha256":  "B4FA432BA8B4A62C01A5B36D0F5E7B7E1E9D3FF88003B459C47FDEE511017BC5",
+                            "path":  "src/ReplayMod.Core/ReplayStudioLights.cs"
+                        },
+                        {
+                            "sha256":  "76FAAB6575AB9742586743C14DE3ADFE59FB3F2945C17699C290CAF0AA52E767",
+                            "path":  "src/ReplayMod.Core/ReplayVfxPlayback.cs"
+                        },
+                        {
+                            "sha256":  "6679E46579E853436D4CB1C9DB7CC2CE461B8E8EB037F6D6ABD8A52933345922",
+                            "path":  "src/ReplayMod.Core/ReplayStudioLightCapabilities.cs"
+                        },
+                        {
+                            "sha256":  "CF95E0C19D34A9BFE1A7E9DDBF42A5A54919F21861EED88658AD963E28D32A32",
+                            "path":  "src/ReplayMod.Core/ReplayStudioLightCookie.cs"
+                        },
+                        {
+                            "sha256":  "C9D3F129459B51923FAA35944132940899CF0D739EBDFDFA8D407B1F5DC6D339",
+                            "path":  "src/ReplayMod.Core/ReplayVfxPolicy.cs"
+                        },
+                        {
+                            "sha256":  "4AA70AF90CF81DA944E1BCADA5AE59BFD8994BDAC0A765F6D4FC70D0F227B14C",
+                            "path":  "src/ReplayMod.Core/RollingReplayBuffer.cs"
+                        },
+                        {
+                            "sha256":  "3B68349AC4BC90E3A69736C3890E2A191E9AC9BEAAC4736DDE23838AA3E6C1BE",
+                            "path":  "src/ReplayMod.Core/SeekCheckpointCache.cs"
+                        },
+                        {
+                            "sha256":  "58DCCC80290BF4BBE09E2AF5AC847985FF304E2EEAC8C5AAF6241D4D80607624",
+                            "path":  "src/ReplayMod.Core/ReplayWorldPlayback.cs"
+                        },
+                        {
+                            "sha256":  "BA0C0CD1704F72A7CFD18DA8FD11C661BA00BB09E22E465F51B71596F2C6BCD9",
+                            "path":  "src/ReplayMod.Core/RollingRecordingController.cs"
+                        }
+                    ],
+    "projectReferences":  0,
+    "embeddedResources":  1,
+    "resources":  [
+                      {
+                          "path":  "src/ReplayMod.doorman.json",
+                          "sha256":  "A88D68AD2D8D517E7A24314C56BC0CF6CB9090D2731E71159B561E83695CB461",
+                          "logicalName":  "doorman.json"
+                      }
+                  ],
+    "violations":  0,
+    "buildFiles":  [
+                       {
+                           "sha256":  "A1827D53592AC92C4573DA002C7E94E6C002EDBE04B19BF7A4E320CBCDC1A6DF",
+                           "path":  "src/ReplayMod.csproj"
+                       },
+                       {
+                           "sha256":  "B8E9D6A9DE25DB89E987431293CFA4AA72C4EF0D9185FA709E4DE64CC58A311C",
+                           "path":  "build-local.ps1"
+                       },
+                       {
+                           "sha256":  "D70A911B4C16D96E4ABDA49BB24DB6C217D06CEB7B6D6B245FADFB9A3EF0C64A",
+                           "path":  "tools/Audit-BuildInputs.ps1"
+                       },
+                       {
+                           "sha256":  "52472A50DDB51C0A94E155A6E24EDF49EDEFC6C05FBA98E7171D192D780C5A42",
+                           "path":  "THIRD-PARTY-NOTICES.txt"
+                       }
+                   ],
+    "allLocalSourceFiles":  [
+                                {
+                                    "sha256":  "A880EB9A7A4E7E77BFB88FAAC46E528B3EA77C1A7C7B1143D4E048C23204C754",
+                                    "path":  "src/ModStates.cs"
+                                },
+                                {
+                                    "sha256":  "AFF6DA812A81A25D7AA41442EA694A03AB2FF87EF1D1B26475C1D55E7AB0C325",
+                                    "path":  "src/Properties/AssemblyInfo.cs"
+                                },
+                                {
+                                    "sha256":  "258A0AD1E2F04553A66AEE041450B36D7E4874CB3690CF1B56C3ADB4374ADBAC",
+                                    "path":  "src/ReplayMod.Camera/CameraManager.cs"
+                                },
+                                {
+                                    "sha256":  "C4133F62F4EF3EB3F489171C2007216A4464F645F895A5C616941D40B7CAA4E7",
+                                    "path":  "src/ReplayMod.Camera/CameraPreviewVisibility.cs"
+                                },
+                                {
+                                    "sha256":  "BC23A6139F13E63264610E413D76E702207931AB09580DB09D7823D961583442",
+                                    "path":  "src/ReplayMod.Camera/CameraWaypoint.cs"
+                                },
+                                {
+                                    "sha256":  "FB18A549B185ACB998AC85EDC1D5ED94610CF428E1AD6F5958ED2E5A19323A2A",
+                                    "path":  "src/ReplayMod.Camera/ReplayCameraPreview.cs"
+                                },
+                                {
+                                    "sha256":  "D436E8524B413AA9289212ADE9D3EF45ABD5C009B7F203856475DFBFFB36D7EE",
+                                    "path":  "src/ReplayMod.Camera/SplineSegment.cs"
+                                },
+                                {
+                                    "sha256":  "CB25219A14952E9E38EEC91955F08FD6F4CEA68C86876F7200E614F4D5FC6309",
+                                    "path":  "src/ReplayMod.Camera/SplineSegmentSave.cs"
+                                },
+                                {
+                                    "sha256":  "143ABC3405E8D69BCE7E02BE1C8F2FDF77E455D1CD39B7878332DF99A4E7C91F",
+                                    "path":  "src/ReplayMod.Camera/VisualWaypoints.cs"
+                                },
+                                {
+                                    "sha256":  "69801D24173AE01B72DC5160CEE15C2C0E6615D653330934C101660439A23535",
+                                    "path":  "src/ReplayMod.Camera/WaypointEditMenu.cs"
+                                },
+                                {
+                                    "sha256":  "3C9F39967CD062ACA9FE9688E888B70569584645CD8718A7C5B41A9EB814331E",
+                                    "path":  "src/ReplayMod.Core/BoundedEventBuffer.cs"
+                                },
+                                {
+                                    "sha256":  "9D9CC8CA7A51B696C0AAB047BE076EA9584E654155333BD9EC2839A67F15F6FF",
+                                    "path":  "src/ReplayMod.Core/CameraActorLifetimeIndex.cs"
+                                },
+                                {
+                                    "sha256":  "4DA3D7E8B72CD833A73E32D7DE2E2F2E74391EF71C029B190A546A5F29EB30B1",
+                                    "path":  "src/ReplayMod.Core/CargoParachuteTimeline.cs"
+                                },
+                                {
+                                    "sha256":  "E27A9A992A9F837188E0E074692668E6B52E20B898832BC61CC5C25A62A6FDDA",
+                                    "path":  "src/ReplayMod.Core/NativeCameraRefreshScope.cs"
+                                },
+                                {
+                                    "sha256":  "63DDCE3AF525395EB8739163237D0C1F0E262D148DB7582EB53909A6FE76B37A",
+                                    "path":  "src/ReplayMod.Core/PilotEyeTimeline.cs"
+                                },
+                                {
+                                    "sha256":  "8C90C186C0C18CA2FACC01EB10C66DE2619A0E0BB6AB41989EDCEA5DE6BF68F9",
+                                    "path":  "src/ReplayMod.Core/PlaybackControlState.cs"
+                                },
+                                {
+                                    "sha256":  "2AC05CEB53EF3636483A080B5D92F0DB9F9419CA9B7A13DE13B85FECC92613FB",
+                                    "path":  "src/ReplayMod.Core/PlaybackReadiness.cs"
+                                },
+                                {
+                                    "sha256":  "050F4A9C771A0761B67EFF42E24F17AA3C051A31B5FA677547F999CD4421077E",
+                                    "path":  "src/ReplayMod.Core/Player.ActorIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "6E69709BB7EEF8E32B2BC668F8D3F7D004FCAC9F98AB3E58A834F606203C6274",
+                                    "path":  "src/ReplayMod.Core/Player.CameraLifetimes.cs"
+                                },
+                                {
+                                    "sha256":  "126324876267F4BEA7C057449C987B22446A3233485B03B75C9894A20DA6A707",
+                                    "path":  "src/ReplayMod.Core/Player.cs"
+                                },
+                                {
+                                    "sha256":  "3477EF2E0A7345DE26823C638861A1BDC297880C7EF7D6F38AA62AC8EA2644E5",
+                                    "path":  "src/ReplayMod.Core/Player.Lighting.cs"
+                                },
+                                {
+                                    "sha256":  "FE9D0702C0D7A38BE776406C359BA30916278C43E9AD8CE7F880108E8766D09B",
+                                    "path":  "src/ReplayMod.Core/Player.RecordedPose.cs"
+                                },
+                                {
+                                    "sha256":  "04EF06CCC4E97604DBF01B7204EC67C5C14D2EFA74DE0210AC1D58FE59971B75",
+                                    "path":  "src/ReplayMod.Core/Recorder.ActorIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "420086AB67ABE195C97D9CBADA97A5B1169D88E77E6538B4C4CB8C4074D92E35",
+                                    "path":  "src/ReplayMod.Core/Recorder.AircraftLifecycle.cs"
+                                },
+                                {
+                                    "sha256":  "FFCDEC59B5B64EE89E46E6BE3E056598FB3A979E19367FCB1E96551DE7D9202E",
+                                    "path":  "src/ReplayMod.Core/Recorder.AircraftVisuals.cs"
+                                },
+                                {
+                                    "sha256":  "6466094741F98107D1F27C3BFD91F78012A5106829061D8B92FD290138DDF3B9",
+                                    "path":  "src/ReplayMod.Core/Recorder.Buildings.cs"
+                                },
+                                {
+                                    "sha256":  "E17330D7F609B6AB042382BD69C7A74F918654014F76AB1A9A5CE85FD4F74B37",
+                                    "path":  "src/ReplayMod.Core/Recorder.Cargo.cs"
+                                },
+                                {
+                                    "sha256":  "D15F32D30F86ED2D625CDF6964A98A74927CF8CAFCE1E162B9E025E0E5ED59E3",
+                                    "path":  "src/ReplayMod.Core/Recorder.CargoParachutes.cs"
+                                },
+                                {
+                                    "sha256":  "B1515FC26F19D59CB04261DE9490B73263D9A874628EF1BC5AA70B12D1A23497",
+                                    "path":  "src/ReplayMod.Core/Recorder.Countermeasures.cs"
+                                },
+                                {
+                                    "sha256":  "F0110402B08A16DDD11B10514FF85D146CA493D7DDD001DBE607C5CDC7799B68",
+                                    "path":  "src/ReplayMod.Core/Recorder.cs"
+                                },
+                                {
+                                    "sha256":  "05CB1B9B01A038057ECCC051D208AA50F76C6C09D59D0F1A547E22A42E5DDA83",
+                                    "path":  "src/ReplayMod.Core/Recorder.EjectionEyes.cs"
+                                },
+                                {
+                                    "sha256":  "56416BF18588A80A1D0E78865435249A154597B57071162E72F86534ED02BC0B",
+                                    "path":  "src/ReplayMod.Core/Recorder.FuelFlames.cs"
+                                },
+                                {
+                                    "sha256":  "9C9D9CB1231A277A809B52B4D1250D92E564EEADFBBC2FA01946988F1A5C340E",
+                                    "path":  "src/ReplayMod.Core/Recorder.Guns.cs"
+                                },
+                                {
+                                    "sha256":  "DFBA8292B002DFFBF1AADC04B4B7A95EF32FBC7B8DDB2B66710114AC0670D826",
+                                    "path":  "src/ReplayMod.Core/Recorder.Lighting.cs"
+                                },
+                                {
+                                    "sha256":  "703CD0126AA6BB0F4C2201171F7B8C67D39D3A515A88C6EB0B2FAF21EC5A25DF",
+                                    "path":  "src/ReplayMod.Core/Recorder.MissileMotion.cs"
+                                },
+                                {
+                                    "sha256":  "4716DFA4408B4586BE8FC082800F7EA5A9B64E17DB0F1FEE7F49A961A8BA8B10",
+                                    "path":  "src/ReplayMod.Core/Recorder.MissileMounts.cs"
+                                },
+                                {
+                                    "sha256":  "C5191FA3E3FDB25B6764FC6F11CB8F93C2792529C9B1AE254184E055D388A32B",
+                                    "path":  "src/ReplayMod.Core/Recorder.Vfx.cs"
+                                },
+                                {
+                                    "sha256":  "8C7F4E78CEBDF1D25453F417B3F165ED8D110FD91940E98DF562B1634A305780",
+                                    "path":  "src/ReplayMod.Core/Recorder.World.cs"
+                                },
+                                {
+                                    "sha256":  "964C8E82B1A15E24F16CD815FADDDABBD9920B258A47A92E9D2F4ADA9DE17CFB",
+                                    "path":  "src/ReplayMod.Core/RecoverableReplayWriter.cs"
+                                },
+                                {
+                                    "sha256":  "E2C296FFC92294999EE859CCD31876870D2904C5EE7C11A8FBB0722015F94458",
+                                    "path":  "src/ReplayMod.Core/ReplayActorRegistry.cs"
+                                },
+                                {
+                                    "sha256":  "6CFE502EA3786CE48E26375EA5A058B1E1979C1BEE9259968F821F7CDDF074D6",
+                                    "path":  "src/ReplayMod.Core/ReplayAircraftLights.cs"
+                                },
+                                {
+                                    "sha256":  "435D712D783D352E8E2011E532AA8E410DF4C2F74DF782BEF26C72231550D8BD",
+                                    "path":  "src/ReplayMod.Core/ReplayAircraftVisualLatePass.cs"
+                                },
+                                {
+                                    "sha256":  "768038BAE46AF95C1840618D32227548A0157E6E9E6238B11C51D03B7B560B69",
+                                    "path":  "src/ReplayMod.Core/ReplayAircraftVisuals.cs"
+                                },
+                                {
+                                    "sha256":  "0D8C1ED350CEF64D87E2BB896AC06D85CDFF9B8C45C72C8ED30CFAB9F3915EC6",
+                                    "path":  "src/ReplayMod.Core/ReplayBoosterState.cs"
+                                },
+                                {
+                                    "sha256":  "5B9B2A4DA0895D504D66666B20BAC7673F990A404D3263BB7A8D913F2EA7FA95",
+                                    "path":  "src/ReplayMod.Core/ReplayBuildingPresentation.cs"
+                                },
+                                {
+                                    "sha256":  "482414593CB76119FBBB7B897EC18FA4FCF719711FD805072F7BAEEA685EA390",
+                                    "path":  "src/ReplayMod.Core/ReplayBulletLifetime.cs"
+                                },
+                                {
+                                    "sha256":  "14378465D8F6E6F8411F06DBBCDA1E439640D570D81A91B469F489207B951721",
+                                    "path":  "src/ReplayMod.Core/ReplayCargoMounts.cs"
+                                },
+                                {
+                                    "sha256":  "9C2CC23FD579AEF3BCAF8C204FAD72B9DB67BF181B2C2E256A99D501215B58E9",
+                                    "path":  "src/ReplayMod.Core/ReplayCargoParachutes.cs"
+                                },
+                                {
+                                    "sha256":  "9DF979654C6E1121970BE725C343CE1BDB887F6B1BF5EBD85024899E261FD07A",
+                                    "path":  "src/ReplayMod.Core/ReplayCloseCameraState.cs"
+                                },
+                                {
+                                    "sha256":  "B580A4B0E219E53B79D7E20B794E6C9AAA52CC72E675ADAD1864EAFE2A3B3BB6",
+                                    "path":  "src/ReplayMod.Core/ReplayCloseCameraVisibility.cs"
+                                },
+                                {
+                                    "sha256":  "14497ABFD9CED25DCF8D038530D079CA3EF104D6C09D8205A1FBB523454403A4",
+                                    "path":  "src/ReplayMod.Core/ReplayCloudClockState.cs"
+                                },
+                                {
+                                    "sha256":  "51437902104EE329F61B7E20334B29C4B628FDCEC80C184BE345E3309862543D",
+                                    "path":  "src/ReplayMod.Core/ReplayCloudParticleClock.cs"
+                                },
+                                {
+                                    "sha256":  "4805236F001735DD2A8866B9844C45CAB104DDCA4316599F2916129EF4931A9B",
+                                    "path":  "src/ReplayMod.Core/ReplayCockpitFlightScreens.cs"
+                                },
+                                {
+                                    "sha256":  "755A73EF7B9B4C268EC856D210C570E74E96184A2C6BDF8E59F74A4D4A21BE04",
+                                    "path":  "src/ReplayMod.Core/ReplayCockpitSeats.cs"
+                                },
+                                {
+                                    "sha256":  "7FF47087A26CAC885CA2DAAD0F8247D53A56099BB6FFB1A2B6B738DF3373EEE4",
+                                    "path":  "src/ReplayMod.Core/ReplayCountermeasureIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "1A5654C94C484996DA9A443196286BDC45A12939353BB79B336DA0FBF6EB311A",
+                                    "path":  "src/ReplayMod.Core/ReplayCountermeasureState.cs"
+                                },
+                                {
+                                    "sha256":  "B951AEA2029B6DA5ED5E30E571367131BF41C16725CDAAE1183E7CA4C8EC75C5",
+                                    "path":  "src/ReplayMod.Core/ReplayCountermeasureVisual.cs"
+                                },
+                                {
+                                    "sha256":  "764F310F9822AB80551C98C08289736ABB9E21497576949A78525429487C7581",
+                                    "path":  "src/ReplayMod.Core/ReplayDamageParticleMotion.cs"
+                                },
+                                {
+                                    "sha256":  "EC646E65388FAB3075FF49EFF0D41CE332ACF986F4511515ACF11386AFEBA7C8",
+                                    "path":  "src/ReplayMod.Core/ReplayDamageStatePolicy.cs"
+                                },
+                                {
+                                    "sha256":  "FA40F3AC261AEFE4BE33A2156063A59BCB0D1DBD53A3E22FAD147A8CAD7CE646",
+                                    "path":  "src/ReplayMod.Core/ReplayEngineTimeline.cs"
+                                },
+                                {
+                                    "sha256":  "5C23B69B422CFC713957B123749483C47ABEDA18136DE925404FB8AC099158C2",
+                                    "path":  "src/ReplayMod.Core/ReplayFileDelete.cs"
+                                },
+                                {
+                                    "sha256":  "C5DCE31A9E9167B36A8AE968DC008E2A7DE68666F9B565CBFED34A3C61DBC975",
+                                    "path":  "src/ReplayMod.Core/ReplayFileRename.cs"
+                                },
+                                {
+                                    "sha256":  "6A7E9C065CFEE177ED2EDE12C4728299084B30B999C85CCFDCDB847C4E4A8051",
+                                    "path":  "src/ReplayMod.Core/ReplayFileWriter.cs"
+                                },
+                                {
+                                    "sha256":  "B6CA512A6CF4C58F6A8AFB46E57B52E747F69DA92E61C32D7D3BA21A7B371B48",
+                                    "path":  "src/ReplayMod.Core/ReplayFlightInstrumentDisplay.cs"
+                                },
+                                {
+                                    "sha256":  "816A12559A01BBFEC0209FB51D7B8BD977D486D8E57434C43BCACF252B4900C6",
+                                    "path":  "src/ReplayMod.Core/ReplayFrameReader.cs"
+                                },
+                                {
+                                    "sha256":  "6AA0C69EC99209869C3736B516B7B1D3A2C222B34E0562B1CDA8C11B31879D48",
+                                    "path":  "src/ReplayMod.Core/ReplayFuelFlameState.cs"
+                                },
+                                {
+                                    "sha256":  "9BA5299D9EC1711118502C11ED580E8804585A4B97E2B1DE1E1634D81C83BE11",
+                                    "path":  "src/ReplayMod.Core/ReplayFuelFlameVisual.cs"
+                                },
+                                {
+                                    "sha256":  "AF920276BB76D278BBF93C8B458C6D774E13376D17A9B03B9D660954F8195727",
+                                    "path":  "src/ReplayMod.Core/ReplayGunAudioPlayback.cs"
+                                },
+                                {
+                                    "sha256":  "F746D10B36E23490F18A169E812593234DC1AF7A052C1428CCC593E21E304A5F",
+                                    "path":  "src/ReplayMod.Core/ReplayGunBurstState.cs"
+                                },
+                                {
+                                    "sha256":  "86E5E03CC243655020F72D84AE3CCC53BD1C74C59FA244AAC5F329990BFF3CBC",
+                                    "path":  "src/ReplayMod.Core/ReplayGunIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "D16F74C06F67406D8A39ADAC3CA3A5657EF3B26185A5410B52DB3969601BDD21",
+                                    "path":  "src/ReplayMod.Core/ReplayGunSpin.cs"
+                                },
+                                {
+                                    "sha256":  "ED417E7BE307CE54B4F978EF175D6F1200111CC4A72E08199BF44C1FEBB0A8D2",
+                                    "path":  "src/ReplayMod.Core/ReplayGunSpinState.cs"
+                                },
+                                {
+                                    "sha256":  "4B551026DE3771C80DF574C56DBE63FC6DC6D287DE5CE2A19566645AC1CC76C5",
+                                    "path":  "src/ReplayMod.Core/ReplayIntegrityCheck.cs"
+                                },
+                                {
+                                    "sha256":  "55E1A997F7CE4F6D7D51D30323BB7F3FB53FCE4C08D020F09FA9971CE48BD31E",
+                                    "path":  "src/ReplayMod.Core/ReplayInteriorPresentation.cs"
+                                },
+                                {
+                                    "sha256":  "8F8E8B11929A4E4F8443F84936FDD20E6E22B7C547701843E71C76C6D31FECFC",
+                                    "path":  "src/ReplayMod.Core/ReplayInteriorVisibilityState.cs"
+                                },
+                                {
+                                    "sha256":  "A3B1EBA6E2F5A352FE498DAE948C048F4895D4E315576C9D3B86111E940E40E9",
+                                    "path":  "src/ReplayMod.Core/ReplayManager.cs"
+                                },
+                                {
+                                    "sha256":  "D4FFAA0A19520525EC620D7C9317E03FBBC159BD5947E3A26BF4BFB7113E75D0",
+                                    "path":  "src/ReplayMod.Core/ReplayMapIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "BADE1CDE5DA30438A95D46870E6B70452586C400F7E9150B66B4F90940ABA3BE",
+                                    "path":  "src/ReplayMod.Core/ReplayMapPlayback.cs"
+                                },
+                                {
+                                    "sha256":  "5E94EB19B03E844ABBC048CECF6BEA1CDA0FA288DCE66B6C53976C357911185B",
+                                    "path":  "src/ReplayMod.Core/ReplayMapPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "B00242E41F06EAEDF0E8F04B67B5AACB1E019A347AC870F5EFCEF2557B30DC28",
+                                    "path":  "src/ReplayMod.Core/ReplayMissileMounts.cs"
+                                },
+                                {
+                                    "sha256":  "6B5028EE59D7D2CEA22D7788F8C9C68C692C42FC6E8F093F14D33DEF0E40D68C",
+                                    "path":  "src/ReplayMod.Core/ReplayMotionSmoothing.cs"
+                                },
+                                {
+                                    "sha256":  "D003FFAFB26715D3DE4B87D155285D30199A17B872157BB0A369FF60077BDD9A",
+                                    "path":  "src/ReplayMod.Core/ReplayNavMaterialPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "1F1FC12342C4CC390D7C5F12127E35A57AB37982431AF9E6B6B0437526A0E673",
+                                    "path":  "src/ReplayMod.Core/ReplayOperationBarrier.cs"
+                                },
+                                {
+                                    "sha256":  "CC63209925E94ACC4A5729A2EE66CD44BF6F6795DFB3DD2536D6AB75FA37F47F",
+                                    "path":  "src/ReplayMod.Core/ReplayPartHealthPresentation.cs"
+                                },
+                                {
+                                    "sha256":  "6DB8C54A57D943A85E3072CFB18F94ED5515975E241EDA4F3C79FB76CE45E370",
+                                    "path":  "src/ReplayMod.Core/ReplayPartIndex.cs"
+                                },
+                                {
+                                    "sha256":  "CC9B3349EC88AF0B789CF6B3C70E2275DA8C54B3A15D9D9FEDA7E5B32D931C33",
+                                    "path":  "src/ReplayMod.Core/ReplayPoseInterpolation.cs"
+                                },
+                                {
+                                    "sha256":  "E1DA51AC69BB001B687E52C2CFED721A0A5809BC00E43E91FC767E43E1ACDE68",
+                                    "path":  "src/ReplayMod.Core/ReplayPropAudioPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "A88B72DDAA01BB19E1A11554046274842CF70365731C742B1CFC1B465C9EA714",
+                                    "path":  "src/ReplayMod.Core/ReplayRecordedDamageScope.cs"
+                                },
+                                {
+                                    "sha256":  "0093BDD1B2FCCA3293D29E69B4D8F67B7762FD7381AE4088A58BBB2427A19DF8",
+                                    "path":  "src/ReplayMod.Core/ReplayRecordingHeader.cs"
+                                },
+                                {
+                                    "sha256":  "5DE2602367C7C9827875EC7F16B7BDE9045CC356E9511F831664EAB648BA76D0",
+                                    "path":  "src/ReplayMod.Core/ReplayRecordingProvenance.cs"
+                                },
+                                {
+                                    "sha256":  "58F36C7F8344237F4F6FFFFCB75FE23DC849668859385B2E910292B6EBF0BB5F",
+                                    "path":  "src/ReplayMod.Core/ReplayRecordingRecovery.cs"
+                                },
+                                {
+                                    "sha256":  "081F6A86965624B3DDC6E0F77B112BA3E1D98FA81BFF1175C22C97E9D92B781F",
+                                    "path":  "src/ReplayMod.Core/ReplayRecordTransport.cs"
+                                },
+                                {
+                                    "sha256":  "14246987841BDE2A000567B237494649E4760D9230299FFC8A2574C1CF1F792D",
+                                    "path":  "src/ReplayMod.Core/ReplayRotorSpeedPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "01DBDAB23E9EEFF9C4F9D57937EC2C6502F635288F3ACDCB63A6367B1A4A69AA",
+                                    "path":  "src/ReplayMod.Core/ReplayRuntime.cs"
+                                },
+                                {
+                                    "sha256":  "B4E596465F76590DAD806B617FEB38580F8336A99D7F3F3B3D62086077E32610",
+                                    "path":  "src/ReplayMod.Core/ReplaySeekState.cs"
+                                },
+                                {
+                                    "sha256":  "AC2913BA4744F784BC92995FF5FE4523101CD461353ED892C8D4F3A11BFCA109",
+                                    "path":  "src/ReplayMod.Core/ReplaySpawnPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "6679E46579E853436D4CB1C9DB7CC2CE461B8E8EB037F6D6ABD8A52933345922",
+                                    "path":  "src/ReplayMod.Core/ReplayStudioLightCapabilities.cs"
+                                },
+                                {
+                                    "sha256":  "CF95E0C19D34A9BFE1A7E9DDBF42A5A54919F21861EED88658AD963E28D32A32",
+                                    "path":  "src/ReplayMod.Core/ReplayStudioLightCookie.cs"
+                                },
+                                {
+                                    "sha256":  "B4FA432BA8B4A62C01A5B36D0F5E7B7E1E9D3FF88003B459C47FDEE511017BC5",
+                                    "path":  "src/ReplayMod.Core/ReplayStudioLights.cs"
+                                },
+                                {
+                                    "sha256":  "76FAAB6575AB9742586743C14DE3ADFE59FB3F2945C17699C290CAF0AA52E767",
+                                    "path":  "src/ReplayMod.Core/ReplayVfxPlayback.cs"
+                                },
+                                {
+                                    "sha256":  "C9D3F129459B51923FAA35944132940899CF0D739EBDFDFA8D407B1F5DC6D339",
+                                    "path":  "src/ReplayMod.Core/ReplayVfxPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "58DCCC80290BF4BBE09E2AF5AC847985FF304E2EEAC8C5AAF6241D4D80607624",
+                                    "path":  "src/ReplayMod.Core/ReplayWorldPlayback.cs"
+                                },
+                                {
+                                    "sha256":  "BA0C0CD1704F72A7CFD18DA8FD11C661BA00BB09E22E465F51B71596F2C6BCD9",
+                                    "path":  "src/ReplayMod.Core/RollingRecordingController.cs"
+                                },
+                                {
+                                    "sha256":  "4AA70AF90CF81DA944E1BCADA5AE59BFD8994BDAC0A765F6D4FC70D0F227B14C",
+                                    "path":  "src/ReplayMod.Core/RollingReplayBuffer.cs"
+                                },
+                                {
+                                    "sha256":  "3B68349AC4BC90E3A69736C3890E2A191E9AC9BEAAC4736DDE23838AA3E6C1BE",
+                                    "path":  "src/ReplayMod.Core/SeekCheckpointCache.cs"
+                                },
+                                {
+                                    "sha256":  "FA2B6474CC37B19BAA00DB67846C62517FF346A5F730BA8C6A0BB7FB1A29D7F4",
+                                    "path":  "src/ReplayMod.Core/SnapshotHistory.cs"
+                                },
+                                {
+                                    "sha256":  "B9ECA8AB3B3EE420BD930476BD53725F13DA0EB66EB334152B450733534DE005",
+                                    "path":  "src/ReplayMod.Core/UnitController.ActorIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "ACC1C22E6357E3A5FF616EB8EF896942DBE97A343F925C5339BA67CB5CB2FEF6",
+                                    "path":  "src/ReplayMod.Core/UnitController.AircraftLifecycle.cs"
+                                },
+                                {
+                                    "sha256":  "242065C824655304D81C1E31F0FFDAED09994B4DE1AC9850E4EE79BB545511E5",
+                                    "path":  "src/ReplayMod.Core/UnitController.AircraftVisuals.cs"
+                                },
+                                {
+                                    "sha256":  "7461631B4FC6A256F0B548E1F2F73AB9C44772312D5D5A9D96ABD3A3045B3DBB",
+                                    "path":  "src/ReplayMod.Core/UnitController.Cargo.cs"
+                                },
+                                {
+                                    "sha256":  "C0F264DCD1F1CA9FF1E25151B7872F7D0AC1CED17E8FC86C4D425B7CE5940A01",
+                                    "path":  "src/ReplayMod.Core/UnitController.CargoParachutes.cs"
+                                },
+                                {
+                                    "sha256":  "8A7FBFA9650E381CBA82AEEEDCE78C72C37E22257B53A1583747CEC26466580C",
+                                    "path":  "src/ReplayMod.Core/UnitController.Countermeasures.cs"
+                                },
+                                {
+                                    "sha256":  "209DB67FD3CBF118A1AF2EDCF7A42B5FEEF26790004D43127B3E8A8CA4D34BD5",
+                                    "path":  "src/ReplayMod.Core/UnitController.cs"
+                                },
+                                {
+                                    "sha256":  "1C139A16F46DE1D8899246FFD9D129053EB8A6DD63CEE60E4C79FED4ACDF40DE",
+                                    "path":  "src/ReplayMod.Core/UnitController.EjectionEyes.cs"
+                                },
+                                {
+                                    "sha256":  "4D75DBD6B8E4EFECCC448050E67CB1BAD73CB42E7C00630AA34956CB18C193A5",
+                                    "path":  "src/ReplayMod.Core/UnitController.FuelFlames.cs"
+                                },
+                                {
+                                    "sha256":  "73B21BD521624C3F2F4E4F23BD548D8637A423AF142E7F70EEAB0734AC42876E",
+                                    "path":  "src/ReplayMod.Core/UnitController.Guns.cs"
+                                },
+                                {
+                                    "sha256":  "DF49B6B65A710CDACB781421545B2E650C1DFC08CE7D26E9B6C3433356F51962",
+                                    "path":  "src/ReplayMod.Core/UnitController.Lighting.cs"
+                                },
+                                {
+                                    "sha256":  "EF31067056EB472EAB49CAA9FBB17914D473D101CE2B4A71CA2D3804433E1DE3",
+                                    "path":  "src/ReplayMod.Core/UnitController.MapBuildings.cs"
+                                },
+                                {
+                                    "sha256":  "57BA655B6D7882FCD3B541E2CDC716247D1220A345A58F4C7B70D130643F805A",
+                                    "path":  "src/ReplayMod.Core/UnitController.MissileImpact.cs"
+                                },
+                                {
+                                    "sha256":  "5D6DF1B1D652679D77010330686B119857AC5763012CE0A180473B345DE086BA",
+                                    "path":  "src/ReplayMod.Core/UnitController.MissileMounts.cs"
+                                },
+                                {
+                                    "sha256":  "A8FF375FDF4BA34D1D398E659FFE8D1F101E778BD635FD043E27171BFE305900",
+                                    "path":  "src/ReplayMod.Core/UnitController.MotionSmoothing.cs"
+                                },
+                                {
+                                    "sha256":  "B9107FF6C78871D9B1136FD04E497C7B2E75B183F033A3C6D68986276A92FC15",
+                                    "path":  "src/ReplayMod.Core/UnitController.Vfx.cs"
+                                },
+                                {
+                                    "sha256":  "4F501EEC1F502A860A98660319B065877E0A35DDEB52C33456A570C8930F4DBD",
+                                    "path":  "src/ReplayMod.Core/UnitController.World.cs"
+                                },
+                                {
+                                    "sha256":  "A1827D53592AC92C4573DA002C7E94E6C002EDBE04B19BF7A4E320CBCDC1A6DF",
+                                    "path":  "src/ReplayMod.csproj"
+                                },
+                                {
+                                    "sha256":  "C7516880FBE085DCF2A3F9E7E344866291F47B5F4A1D11E139224EF4CF092179",
+                                    "path":  "src/ReplayMod.Data/ActorIdentitySnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "D9EBBDF6DFA3D9812D3F0ED8305593B565A51CFF1486C16D6D4AF36BB4BB5BA8",
+                                    "path":  "src/ReplayMod.Data/AircraftLightingSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "DE5F5E2F008D418A86CEE29A5E4319F2BF5367877C726B4F2F6A190B0F83B696",
+                                    "path":  "src/ReplayMod.Data/AircraftPartMotionSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "196B17B583D1924E61E91BAAFA5FE0D984B209CB6A22198CE2765E41BC818129",
+                                    "path":  "src/ReplayMod.Data/AircraftVisualSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "F4FFF6E604318F8E4817EE7FCA1B6E27CAA8EE043322E1F81EB23B2847D6F15D",
+                                    "path":  "src/ReplayMod.Data/BuildingStateSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "EB10ECEE9FB8118AECB141DC77378EF9A8EE0063B0559F6E39FB317839CD3983",
+                                    "path":  "src/ReplayMod.Data/CountermeasureSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "82AC773070A71BE441E28457E17FA381D9D9EB91BC4F3B5CB8B0E3130CF176BA",
+                                    "path":  "src/ReplayMod.Data/FuelFlameSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "FADF8E34E5F8EFE420F6D2A73FA49F1335791539EE4594BA08D3ADCC40879462",
+                                    "path":  "src/ReplayMod.Data/Header.cs"
+                                },
+                                {
+                                    "sha256":  "FEEDDB92A67FB2CEF46117109D2D10ADC168883D04A9E72A0D7E6EC545343F5B",
+                                    "path":  "src/ReplayMod.Data/Index.cs"
+                                },
+                                {
+                                    "sha256":  "9EE5A27756F032BE14074F6B3756743641F69F87E49DA7EA3D1035425880AEEB",
+                                    "path":  "src/ReplayMod.Data/Inputs.cs"
+                                },
+                                {
+                                    "sha256":  "AA0D7A379D5B6B3888FC9427B78371FBB5D5851FC95CF0F1FA7DBE7E3761DBA7",
+                                    "path":  "src/ReplayMod.Data/PositionSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "F6D0D5A1E70A1160D1184059E3B8DF5C3450456D030D97A5A0F9EDC4F184BBCA",
+                                    "path":  "src/ReplayMod.Data/SpawnSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "B1C3E4143E07E8486B4C2E224796AAAF993EFFBECBDF46CBC294DA0AB10D9741",
+                                    "path":  "src/ReplayMod.Data/TurretSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "9F526BE0EF7C32919130567E41EC0C8ECC1592E63CEE183A2603011D2CE19A35",
+                                    "path":  "src/ReplayMod.Data/WorldSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "2309C0B4E720B252BC64DAA11625E0B06D501BF2D9C12EE5A3BF10A391FFDA98",
+                                    "path":  "src/ReplayMod.Data/WorldStateSnapshot.cs"
+                                },
+                                {
+                                    "sha256":  "AF49ECBA14E1A55626CFE52EF326E64953D4AEA91A8DEC661BBE82C2F10221C0",
+                                    "path":  "src/ReplayMod.Debug.Patches/BulletSimPatch.cs"
+                                },
+                                {
+                                    "sha256":  "E65F8C8F220A1A140594A0CE32106A58975D796B60F31CE069DC46D175C8C09E",
+                                    "path":  "src/ReplayMod.Debug/DebugTools.cs"
+                                },
+                                {
+                                    "sha256":  "9ECABD624D41A46D7E4B7FEF5C245D4DD29FD854E625850A793364FF4EBCADE9",
+                                    "path":  "src/ReplayMod.Debug/Logger.cs"
+                                },
+                                {
+                                    "sha256":  "0D2B3E914EFA3700228C53003E8597A603976D57561C82D1D170566BF6CD6687",
+                                    "path":  "src/ReplayMod.Debug/MissionManagerPatch.cs"
+                                },
+                                {
+                                    "sha256":  "324609E1094916100E634232440D573F7314AB8BE62BB47A2755BBE7513089FB",
+                                    "path":  "src/ReplayMod.Debug/SinglePlayerButton.cs"
+                                },
+                                {
+                                    "sha256":  "C25B5ABE649F947E5D57C2948967DD83428ED8D0097556D418926CB8B83906F1",
+                                    "path":  "src/ReplayMod.Diagnostics/BackgroundCommand.cs"
+                                },
+                                {
+                                    "sha256":  "BC79074A373AB74AAE6210363ACC6A3EE84C2B9E99C663B4C34BA65B49DC1417",
+                                    "path":  "src/ReplayMod.Diagnostics/DiagnosticsBundleWriter.cs"
+                                },
+                                {
+                                    "sha256":  "ECF99ED1D42A6C0B147557BF22D2AB69A55EE5AFF5CBF04C87C63E1397C5C4B0",
+                                    "path":  "src/ReplayMod.Diagnostics/ReplayBackgroundControl.cs"
+                                },
+                                {
+                                    "sha256":  "7A804D814115967624CF870386238C6C16F422B3107CAB74C3B1FB4FE4EAE92B",
+                                    "path":  "src/ReplayMod.Diagnostics/ReplayDiagnostics.cs"
+                                },
+                                {
+                                    "sha256":  "B57111D819E5D3A6EC6D74DCC2D13FED01E0ADA4A6D47749626241FB5B47E2A5",
+                                    "path":  "src/ReplayMod.Diagnostics/ReplayStartup.cs"
+                                },
+                                {
+                                    "sha256":  "22603953C527417710DCDE5AE57ECD11D5B8C7DFFA31C470629BFCFD7DB7C0C4",
+                                    "path":  "src/ReplayMod.Director/ActorCaptionPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "A0F7EC1E77DEFAA1BF6335944932F3C7164986F22FF40B9FC417A44613BEFC1B",
+                                    "path":  "src/ReplayMod.Director/CameraEventShot.cs"
+                                },
+                                {
+                                    "sha256":  "2CF0498D0CC5E3225D19AD5BAF19E71F05AAD9969432BD22046A9AEF5256CB7A",
+                                    "path":  "src/ReplayMod.Director/CameraOrientation.cs"
+                                },
+                                {
+                                    "sha256":  "8B9AA782ACC4CE07FCAAA822BE1251C2FD82FE073F891498A133D7BA5A28E2B9",
+                                    "path":  "src/ReplayMod.Director/CameraPathSampler.cs"
+                                },
+                                {
+                                    "sha256":  "7EE0F671BF5A0D65833D0142A0A0EF73F4EB15C314E943F57E34ADC97962F627",
+                                    "path":  "src/ReplayMod.Director/CameraRailState.cs"
+                                },
+                                {
+                                    "sha256":  "EAC57DD5F832211B548AAE9F6C85C142CE466C4EBEA685BA5C96C53198F44ED5",
+                                    "path":  "src/ReplayMod.Director/CameraRelativeTracking.cs"
+                                },
+                                {
+                                    "sha256":  "5FEBD58229FC20606B0E1A1B43E701D4E337F57E5902FDCF1E2B709089DEF4C7",
+                                    "path":  "src/ReplayMod.Director/CameraRollMath.cs"
+                                },
+                                {
+                                    "sha256":  "EDB08B53A136FB94660EFEEC3A6CF2D27FFBBBFE07E3DA9C515548E80B5020D4",
+                                    "path":  "src/ReplayMod.Director/CameraTakeClock.cs"
+                                },
+                                {
+                                    "sha256":  "E9250358A9D604C860E7B23862F3F58028237D03D9754BEAC3F1D8B26F6BF1D7",
+                                    "path":  "src/ReplayMod.Director/CameraTargetBinding.cs"
+                                },
+                                {
+                                    "sha256":  "6861D91F38142F20A455D0E3A94828D6238CC376E8C5BC5E2F7EAE824B7AA51E",
+                                    "path":  "src/ReplayMod.Director/CaptureDiscoverySchedule.cs"
+                                },
+                                {
+                                    "sha256":  "B3522684F9B02ACA424173A60752CA96A417567312A4B311DF18D8882A950EFC",
+                                    "path":  "src/ReplayMod.Director/CleanCaptureImguiGuard.cs"
+                                },
+                                {
+                                    "sha256":  "C2393FC3CEA58C31BC10916CC3DF60A2BE798A443CF2E58ECB7D88908A8721E1",
+                                    "path":  "src/ReplayMod.Director/DirectorProject.cs"
+                                },
+                                {
+                                    "sha256":  "649A1D63AC3E0F0023E46A87C9400B800A820854035EF767B1338FB9907A2D74",
+                                    "path":  "src/ReplayMod.Director/DirectorUi.cs"
+                                },
+                                {
+                                    "sha256":  "4E2E392308BB6B2F29676E51D63279D6FA4C2077268C7EB5EA811E2FF40160CB",
+                                    "path":  "src/ReplayMod.Director/GuiCallbackFilter.cs"
+                                },
+                                {
+                                    "sha256":  "32AE9C51F41A7AE2ECB59D203D5FD4129B6C7B8843A9EB58241C0F9F5552E8A2",
+                                    "path":  "src/ReplayMod.Director/PresentationOverrides.cs"
+                                },
+                                {
+                                    "sha256":  "C9913115871B08B34E81613B5437EF80717B9D52ADDCEE63B6D05C78A403CDAA",
+                                    "path":  "src/ReplayMod.Director/ProjectJsonCodec.cs"
+                                },
+                                {
+                                    "sha256":  "6FC609E6E13EB18C2C778421916F9F6DEA8E870A1C99087F83F04F7AB2FC901E",
+                                    "path":  "src/ReplayMod.Director/ReplayCameraPathPreview.cs"
+                                },
+                                {
+                                    "sha256":  "98C2EF0C981EFA2721E06C688F8383E72BA577602390A63F0858CA7451383DCA",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.ActorIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "0DE5E47C2E33A6C20ACDC0A1E6212CA68F4B280394CFE33E03FB9FEB01BD7494",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.cs"
+                                },
+                                {
+                                    "sha256":  "972D6ACB1A7252B830963ABA8BA4E9A34CDA27D82B8E2B357A9E0544D7471179",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Ejection.cs"
+                                },
+                                {
+                                    "sha256":  "86D0601B683A344A56401CEF94826031166B1ABC9B12107ABE1AAAA7B7B336A8",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.EventShots.cs"
+                                },
+                                {
+                                    "sha256":  "9EB19404F74ADA7B96AE77C4EBFBE88262BEF505DFCA4289FAA855364515C849",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Framing.cs"
+                                },
+                                {
+                                    "sha256":  "17A8E62512049D064AFA14EAE6E7F65E19F112A6E2BF1C60EAB33D1052916E26",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Lights.cs"
+                                },
+                                {
+                                    "sha256":  "4DA1DB96E61FB0590B6408472ABE7B2A7CE51AF750F27ECFBA097FCD030D1BFA",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Motion.cs"
+                                },
+                                {
+                                    "sha256":  "DB0582D620C94FFDA1D1F56FADA85A8BB7967232F3C4036231BC023F7C78D1D6",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.NativeCamera.cs"
+                                },
+                                {
+                                    "sha256":  "C813C019DC89B393173A435EFC7C9A219E99A78CFF1EF222F08904E17B40F10E",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Path.cs"
+                                },
+                                {
+                                    "sha256":  "E869D492BB6451DE6237DA137F0270DFF7959AA8E11DFCEC62BC22B874118D44",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Seats.cs"
+                                },
+                                {
+                                    "sha256":  "E3487D8548CC9B39781EF1832C97578E40349AC07DEEE6962E98DDC5C80E2987",
+                                    "path":  "src/ReplayMod.Director/ReplayDirector.Visibility.cs"
+                                },
+                                {
+                                    "sha256":  "840740122F35A2EF7D65062A5BBE6FB6F2111C1C05CE1BC9E4E61347D24B09C0",
+                                    "path":  "src/ReplayMod.Director/StudioLightBeamProfile.cs"
+                                },
+                                {
+                                    "sha256":  "C88A3BBC945F3692AFE0326C9DDDBE30380B4D5D4ADCEEFA7F4D5BF787B0CFFE",
+                                    "path":  "src/ReplayMod.Director/StudioLightSettings.cs"
+                                },
+                                {
+                                    "sha256":  "F0021A91DB3149BE4C3C65D96C24141A4337162499EE9E6EE76EE8640BD7FA43",
+                                    "path":  "src/ReplayMod.Director/TwoAircraftFraming.cs"
+                                },
+                                {
+                                    "sha256":  "6FB6A8340B1CA9AE006EABECDC2959E90364E9F9F7DDD1CFFDBE581703E00EC3",
+                                    "path":  "src/ReplayMod.Director/VisibilityState.cs"
+                                },
+                                {
+                                    "sha256":  "48FDF252A3B041F577FA0A768F7317CC4898A0A94C99FF951343C9F01FCB7A0C",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/ActorIdentityEvent.cs"
+                                },
+                                {
+                                    "sha256":  "471467134C52BE63934F48DC201771F728D093FA11E67E14DBAC0E221E251F2C",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftLightingEvent.cs"
+                                },
+                                {
+                                    "sha256":  "325101C8A766910BA15979A8C833564B88DA2522FAF782C596B804BBD8536C20",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftPartMotionEvent.cs"
+                                },
+                                {
+                                    "sha256":  "CA85EF47154A9AE5C669088242E5FC8EBB9A270A1C28E18009C1D4C280D73274",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftStatusEvent.cs"
+                                },
+                                {
+                                    "sha256":  "EA7385038F68499897E6E05EF0632124F9797C4326F6D78F3A07B765D37C45C6",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftVisualLayoutEvent.cs"
+                                },
+                                {
+                                    "sha256":  "C793E36AE056FE2ACC823CB537294072F6F0EB85B993BA93BF6C56DE10675C0E",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/AircraftVisualStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "1A31C3605AACCE5B6B18F712E2C0F39DD8461F0E934C38A270DBDBC6288C605B",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/BuildingStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "1244B676D0C5B7A2BC6E0761F16640C0D4CA85AA1AA0410702FC14026CCF0D7F",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/BulletEvent.cs"
+                                },
+                                {
+                                    "sha256":  "F67EB4CDE2B5E19E633F20249CA7E1D9A5CC123380F2DE68824F3C39A45ADDD9",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/CargoMountStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "B55220115EDBF5FBA2AFF2FA691CF1EF35428C12734BEAABB583BFB8FE9055FB",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/CargoParachuteStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "96683A2DDCD4E6022176BEFDC917554934A378EB5A8CDE49DB83562B14CF4A96",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/CountermeasureEvent.cs"
+                                },
+                                {
+                                    "sha256":  "5F7788A04CA9A85448B159E78C3A96A1031DC2F1ECCD4812A5914C0BF9B5A382",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/DespawnEvent.cs"
+                                },
+                                {
+                                    "sha256":  "5CB0463577046DCF1E694B04537513CC4B83044D27D443D923764108F024818B",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/DetachPartEvent.cs"
+                                },
+                                {
+                                    "sha256":  "4FC43CC181C1DA39DF5F4B4A2A72F31F42066942C16D88E77839C5F95435A000",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/EjectionEvent.cs"
+                                },
+                                {
+                                    "sha256":  "DC52C230FB557FC2C7962DBEE53938CD8F575F3CE937919931B85473C9E1C9A1",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/EngineCoreStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "342238CA4B95C7AEAC8A54A124956877AF9AE7F2FC39C599DD6F81A305461873",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/FuelFlameStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "4F81117EEF0B71FDB7366D594B5362521D871FA64B9162BCF9894324DD09CFB2",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/FuelTankStatusEvent.cs"
+                                },
+                                {
+                                    "sha256":  "72F916D41D2570EACAFE1B5B0051E4B43BA4DB9394735194BDB19EF88F61F499",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/GunBulletEvent.cs"
+                                },
+                                {
+                                    "sha256":  "CCEC06EBC1350C01E11908A61C2771FC4597502EE30C2FB419CEC34E9AAAA4BC",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/GunSpinStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "1BBD092EDA064A26F7376CC78E32007B93BDB49105829B9822D444C994E7D645",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/HangarDoorStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "865EF57CC7FAD6679A7FB4A5E8C2277B3ABE37C0250588A46BEC7D717F1272C8",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/LandingEvent.cs"
+                                },
+                                {
+                                    "sha256":  "D81A4A384A993F479E64C3F45D0F1B9FCDD2A9CA3FB74D0BDDDD64B5C57A0471",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/MethodInvokeEvent.cs"
+                                },
+                                {
+                                    "sha256":  "50B6149A7A8BCA68D8F8FDC6AF1F2B76AAF2AFD73D4FEAFF163D40CA871719C9",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/MissileDetonationEvent.cs"
+                                },
+                                {
+                                    "sha256":  "7ED1D76D1EB84C12921B75FD48705CA9B37624A48536BB681B7196FD350BEB57",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/MissileMountStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "3E081FB7478E17D16D88ACC99F3503FFD42C00FCE2E3ECB3A85B0725DFE4D587",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/MissileStatusEvent.cs"
+                                },
+                                {
+                                    "sha256":  "AB27B75D6F4CB592262B173EDF91F3A0C227701F15F30189DD68B9E408078080",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/MissileStoresEvent.cs"
+                                },
+                                {
+                                    "sha256":  "5E001827D3B98C9278A54D0107F4C851B4A2CD3BAC32EEAE64B2A9541FEF2F5A",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/PartDamageEvent.cs"
+                                },
+                                {
+                                    "sha256":  "3E83DDBE9D7C31D054967774F3742456D6956F631BC8F82FA3A6313C5013AD78",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/PilotEjectionStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "932C64317B96123A8F6873C81185EAB75794BEC3F7BFEFA7C19BD0EF2EBCA67C",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/SetActiveStationEvent.cs"
+                                },
+                                {
+                                    "sha256":  "53D44067A77A69FEED676DB1E769B0CF7D9997B87E76D6EA52875D7071B41DC9",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/SetGearEvent.cs"
+                                },
+                                {
+                                    "sha256":  "E5427BE7B02A969CCE0C091747CDF67005243725172631D4316B89BE1F5A28CD",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/SpawnEvent.cs"
+                                },
+                                {
+                                    "sha256":  "ABC556BD8E3FBC4913857397D601BAA48F88B25FE93489A6F569D17FBCADC27E",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/UnitStatusEvent.cs"
+                                },
+                                {
+                                    "sha256":  "E1C977B0CB8C76C65A12C12777090EE93D113880D2A46B5C972ADD1C9DBD67A8",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/UpdateInputsEvent.cs"
+                                },
+                                {
+                                    "sha256":  "D26C299D7879D068C2CC09CC51644C41D0303E138DDC7EAD17783A544C6CFF69",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/UpdatePositionEvent.cs"
+                                },
+                                {
+                                    "sha256":  "113FB2D86311001A17B8612E62503EBE8DB7070514314CA99F5D5ABDA63AE9EA",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/UpdateTurretEvent.cs"
+                                },
+                                {
+                                    "sha256":  "F42C600DA7829997CD2AA2ED1486F6A9504DB8E782B6F4C953887A5C3B6905D8",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/WeaponManagerFireEvent.cs"
+                                },
+                                {
+                                    "sha256":  "207D0BC0F153D3443A038C6EB24D9C85EE3D364F7632F46770D7BF7091329A74",
+                                    "path":  "src/ReplayMod.Events.ConcreteEvents/WorldEnvironmentStateEvent.cs"
+                                },
+                                {
+                                    "sha256":  "547DF0FC6DF28537896E5F50119628EBBF42CB8CF4BFCFCF363EB39E0BB9F4EA",
+                                    "path":  "src/ReplayMod.Events/EventType.cs"
+                                },
+                                {
+                                    "sha256":  "5CEBEA36E7D01223A726091F4CA4D85E62DAB92A81F1565B0200CFD6F73CFC33",
+                                    "path":  "src/ReplayMod.Events/IReplayEvent.cs"
+                                },
+                                {
+                                    "sha256":  "5FF8B9A0D8893AD9186399A9731457B76DDBE02DA876090CB2A793D43FAB1748",
+                                    "path":  "src/ReplayMod.Events/ReplayEventAttribute.cs"
+                                },
+                                {
+                                    "sha256":  "F6623A73C477AC4D47D3C0C4F4F1E4E1A350C7F9CB2981E2731E48DA8AE8854C",
+                                    "path":  "src/ReplayMod.Events/ReplayEventFactory.cs"
+                                },
+                                {
+                                    "sha256":  "D7E6FB937F14CB5673AAA810073D2CB2C161DD58E6751A403A91726B5C209E6E",
+                                    "path":  "src/ReplayMod.Events/ReplayEventPool.cs"
+                                },
+                                {
+                                    "sha256":  "CCE054D792C63882C6D13052A6EE64ECB0FB0605A0788929B9323AAA0F2B2E83",
+                                    "path":  "src/ReplayMod.Misc/EventsHelper.cs"
+                                },
+                                {
+                                    "sha256":  "8F2DCCFC17706C93D970F454708C594554AED3C368AEE393BA31B188259F93A6",
+                                    "path":  "src/ReplayMod.Misc/ReflectionCache.cs"
+                                },
+                                {
+                                    "sha256":  "6E57825A33739A47837C95108515FC0F1CBF8AC4AD8B8C796996EA94278AAD77",
+                                    "path":  "src/ReplayMod.Misc/SceneHelper.cs"
+                                },
+                                {
+                                    "sha256":  "90E3745DB560863F71DF7F4412F301E7703C081A443762749A7901B569B1010A",
+                                    "path":  "src/ReplayMod.Misc/Tools.cs"
+                                },
+                                {
+                                    "sha256":  "BB1E8F359F85480645988438A380BE5B282FE0BDE3C88D4995994C6DD8A699A9",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloCombatStatePatche.cs"
+                                },
+                                {
+                                    "sha256":  "5988F21DBFB74787114C81A72FB3BFAF76A8A60240947CB9F96D27E98F690919",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloCombatStatePatches.cs"
+                                },
+                                {
+                                    "sha256":  "A7E693BC6C41F86A870FC2C2F3D78015D70BBA37508A91E46BE651DA217498F3",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloLandingStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "3B9E2E9B3A3880B9CEDFB6C71B4F349A7605351C09AC8BD8BB120B2696533B56",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloTakeoffStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "071929521A67485BCD38D31DF2DF7015502AE21A0782D24283FF4E5D5235133D",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIHeloTransportStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "850A2BB68E875BE3945C1753DCE0EEFC314EA92862BDE6784558F83C138121B2",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotCombatModesPatch.cs"
+                                },
+                                {
+                                    "sha256":  "747474569D63508F9288AD5462B03A387C201370A8C07F5E1617C495F516A5DC",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotLandingStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "D891937EDF60608516B6F23634DB3BD357267B487FFE9B0C6942BF1C0EAC93DA",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotShortLandingStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "A92E0EB124665C62587BBBC8A68B220C7B4EA6FA30C342B00BE58D6C3B5E76AD",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotTakeoffStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "B0E6F44CF9BD411EE4BB55F9F26DFC6F0FD6814662B804779C7D112FD62285B8",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/AIPilotTaxiStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "7144FBC18B977CCB6F10F093B3CD806ACCCC8D3E60F4E6280E20A17682389536",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/PathfinderPatches.cs"
+                                },
+                                {
+                                    "sha256":  "788B5C5E97F50FECADBFFD653384A6A276862363E176D8B2E735A51129956243",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/PilotParkedStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "9202B855586AABF159C182B253ABE67EE14E8EC5892B39F9545553F95B14FD75",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/PilotPatches.cs"
+                                },
+                                {
+                                    "sha256":  "82E12AC7AE9EF9CD761A20813E1C56C6B755E544D71BCBA7825AE6F349137DEC",
+                                    "path":  "src/ReplayMod.Patches.AI_Patches/PilotPlayerStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "8C4D75753203A84A29250F3F0406D615BB8F1CBEEEE8822DF55F94D814664246",
+                                    "path":  "src/ReplayMod.Patches.WeaponPatches/TurretPatch.cs"
+                                },
+                                {
+                                    "sha256":  "53950CA0314E6D53CD4CA43C31FE35BD611F58B285695163217E9953816795A6",
+                                    "path":  "src/ReplayMod.Patches.WeaponPatches/WeaponManagerPatch.cs"
+                                },
+                                {
+                                    "sha256":  "CF6F0AAD0F19B2E20ACF33ABE416E968D856566113132DFF153F1A5C65D4F7E7",
+                                    "path":  "src/ReplayMod.Patches.WeaponPatches/WeaponStationPatch.cs"
+                                },
+                                {
+                                    "sha256":  "E317EE653B0C7011579B0E31E15DD6900190C033393B176C20D0D630D0E638F0",
+                                    "path":  "src/ReplayMod.Patches/AircraftPatch.cs"
+                                },
+                                {
+                                    "sha256":  "D3AF1FA522B88C89C34B5991DFDCF3DDCC9F98F9780AC775A973677409DA3B56",
+                                    "path":  "src/ReplayMod.Patches/BuildingPatch.cs"
+                                },
+                                {
+                                    "sha256":  "CFA8A06E59BB3554A057A1A22AA3427E72CB96931C48674C713364328C32A25A",
+                                    "path":  "src/ReplayMod.Patches/CountermeasurePatches.cs"
+                                },
+                                {
+                                    "sha256":  "1F5B29A5594D926EC6322DEE2C57E2D6D861598FFE2343E8C4A803D1D482D88C",
+                                    "path":  "src/ReplayMod.Patches/DatumPatch.cs"
+                                },
+                                {
+                                    "sha256":  "EEB2219B3CAAB1A05D3BEF55C9620689EB38734B705AD0968E651E3EA6934781",
+                                    "path":  "src/ReplayMod.Patches/GameplayUIPatch.cs"
+                                },
+                                {
+                                    "sha256":  "1C3BFF086492488CC3369AF703AE79218D2258EA8CF4CC1F1A03D642835E1ABD",
+                                    "path":  "src/ReplayMod.Patches/MissilePatch.cs"
+                                },
+                                {
+                                    "sha256":  "F7EA4C298A28B772103FC19B46994FC3E8927FEF7DCF9871246C79BDFD2646B4",
+                                    "path":  "src/ReplayMod.Patches/NativeCameraOwnershipPatch.cs"
+                                },
+                                {
+                                    "sha256":  "024DD028A193735B6CB597D6E5148C47BCD2E5A76F0FD3465673A063DB73ED48",
+                                    "path":  "src/ReplayMod.Patches/NativePlaybackControlsPatch.cs"
+                                },
+                                {
+                                    "sha256":  "17560010538825830510834E2E8BD43549DC4BE463D27864825CBA05F90DAAE3",
+                                    "path":  "src/ReplayMod.Patches/NetworkManagerNuclearOptionPatch.cs"
+                                },
+                                {
+                                    "sha256":  "73F553E8880D119BF65F4326CFBEADF992A528DD03BCF35946E5C8D036BC2286",
+                                    "path":  "src/ReplayMod.Patches/ReplayAircraftLifecyclePatches.cs"
+                                },
+                                {
+                                    "sha256":  "65FC1D0E57E38FBB590184FC73E791E00B8796D05ECB21DF2B602DD0265D71C6",
+                                    "path":  "src/ReplayMod.Patches/ReplayAircraftLightOverridePatch.cs"
+                                },
+                                {
+                                    "sha256":  "6C51E502FAD2B79AA7BCF3BEE846C9E9FFDE23D7A12254749ABE4FFB30ACE838",
+                                    "path":  "src/ReplayMod.Patches/ReplayAircraftVisualPatches.cs"
+                                },
+                                {
+                                    "sha256":  "64015A55E796814BEFBDD9D97A51792E2A2F13AE7BB1888C8F153120E5683883",
+                                    "path":  "src/ReplayMod.Patches/ReplayCameraCollisionPatch.cs"
+                                },
+                                {
+                                    "sha256":  "05180F7739CA7FF3FF33514255B80230599D4C93A34EEEAACDDF8045C08CCF6C",
+                                    "path":  "src/ReplayMod.Patches/ReplayCargoParachutePatch.cs"
+                                },
+                                {
+                                    "sha256":  "C9E03F5FC02DDB3924A98BD6E1185B9F1F3646D82815AD71070C843CF0998F05",
+                                    "path":  "src/ReplayMod.Patches/ReplayCloudParticleClockPatch.cs"
+                                },
+                                {
+                                    "sha256":  "20712631AE4D2DC30153510D5DD8B7E42767491481C06899DF162D595F952E6F",
+                                    "path":  "src/ReplayMod.Patches/ReplayDamageParticleClockPatches.cs"
+                                },
+                                {
+                                    "sha256":  "A29933676D9FCB7A42A4BA2DC3FEB35FA6B589D693CA360701788B4CEE8B94B6",
+                                    "path":  "src/ReplayMod.Patches/ReplayDetailRenderOrder.cs"
+                                },
+                                {
+                                    "sha256":  "D3F1D08AF824440DF860A744ED871599CEA80CE0A0743B1B94E637C1162E09B7",
+                                    "path":  "src/ReplayMod.Patches/ReplayEngineAudioStatePatch.cs"
+                                },
+                                {
+                                    "sha256":  "6C794F8A9ACAE4A27A1CB2012D1C20B28BAB3EB5094615C69575DC028C00D63C",
+                                    "path":  "src/ReplayMod.Patches/ReplayFuelFlamePatches.cs"
+                                },
+                                {
+                                    "sha256":  "2E5B12410677CA64A5EE3714063C72314BD62CBCED4F3B91CD314D543DAE9FB8",
+                                    "path":  "src/ReplayMod.Patches/ReplayGunShotPatch.cs"
+                                },
+                                {
+                                    "sha256":  "97FA68DF2FA63C11B50100BE33E5BF99F8539ADAE75D650A1F1BE38D843AA2A2",
+                                    "path":  "src/ReplayMod.Patches/ReplayInteriorPresentationPatches.cs"
+                                },
+                                {
+                                    "sha256":  "43E76F8C6E553A0E040C114F64F055286780EC43BE19C1E6C30E8A8905821F3F",
+                                    "path":  "src/ReplayMod.Patches/ReplayJoinMenuWaitPatch.cs"
+                                },
+                                {
+                                    "sha256":  "70E56C2EA7EDE3CDCC8AFAEA9534DA24FFD52F0ABF5FB5F920BBC74A12D90BE9",
+                                    "path":  "src/ReplayMod.Patches/ReplayNavMaterialCleanup.cs"
+                                },
+                                {
+                                    "sha256":  "A5F74DCDFD0D3E425B2B8ECB5C2B8F84AB6DAB1749832C6A5E171BD1AD270E0A",
+                                    "path":  "src/ReplayMod.Patches/ReplayPhysicsContinuationLifetime.cs"
+                                },
+                                {
+                                    "sha256":  "DAF2029F4BE3D19686C6B4781C5AE7B03C94A5A3C55E5761A09B7DAF65A0CC45",
+                                    "path":  "src/ReplayMod.Patches/ReplayPilotSetupLifetimePatch.cs"
+                                },
+                                {
+                                    "sha256":  "A2E4AA139C5C2ED9FAF14FEA83E79CD05526F307939208B53588936419EA754D",
+                                    "path":  "src/ReplayMod.Patches/ReplaySceneDelayCancellationPatch.cs"
+                                },
+                                {
+                                    "sha256":  "B93CC37BD5FA6ED6E18DF6680EAA72A586B05CD5D91403EA4A0B10C00B4EC33C",
+                                    "path":  "src/ReplayMod.Patches/ReplayStatePatches.cs"
+                                },
+                                {
+                                    "sha256":  "B9216769BC3EC90507B28F54329B8999F99EBA64FD99F273A3754909169B54D5",
+                                    "path":  "src/ReplayMod.Patches/ReplayVfxPatches.cs"
+                                },
+                                {
+                                    "sha256":  "A424CE7E4A72CA4CA04EAB3613A001EFCADF984F928F28255DE559468ABAF031",
+                                    "path":  "src/ReplayMod.Patches/ReplayWorldPatches.cs"
+                                },
+                                {
+                                    "sha256":  "FA0753B884765F87C201F1467D74258CCB0180B5652B67EDA6FBA4764735E14C",
+                                    "path":  "src/ReplayMod.Patches/SpawnerPatch.cs"
+                                },
+                                {
+                                    "sha256":  "803287F904E857F13429DE4B157B082149AA8A7EA6400C039F620CF1FF66944A",
+                                    "path":  "src/ReplayMod.Patches/StudioCursorPatch.cs"
+                                },
+                                {
+                                    "sha256":  "AE50633C82B345745EF4F52D7384E08C92A846CE2ACAAE3E8AFE0BBC3A246E85",
+                                    "path":  "src/ReplayMod.Patches/UnitCommandPatches.cs"
+                                },
+                                {
+                                    "sha256":  "017D47CCAF6DE9B568E600AE6362E44BBBFC5AA2B3125F3A47C708186CA30508",
+                                    "path":  "src/ReplayMod.Patches/UnitPatch.cs"
+                                },
+                                {
+                                    "sha256":  "A821742158456D48F63317A0638DC3AB11F9419968A028E16750346DF3D7530B",
+                                    "path":  "src/ReplayMod.Patches/UnitRegistryPatch.cs"
+                                },
+                                {
+                                    "sha256":  "E6D153DD6318433A9E948A6765BE7D7C94595EA04E5B43E98E5CD187AA8FEE04",
+                                    "path":  "src/ReplayMod.Patches/UnityPatches.cs"
+                                },
+                                {
+                                    "sha256":  "36A377695FFB2E2C668174C5F0980F9BDD6FC8766BB4846CB7A270860D12E1DE",
+                                    "path":  "src/ReplayMod.Patches/VaporEffectPatch.cs"
+                                },
+                                {
+                                    "sha256":  "BF1E01E85EC56B93F9A1390FEEDB312E436200E745CB57CE307BBC4C4CBA2C06",
+                                    "path":  "src/ReplayMod.UI/NativeMenuPlacement.cs"
+                                },
+                                {
+                                    "sha256":  "45BA929FAB58224AE16DB5066C67D7874F93AD1CCB720281F4833EE9FB8E23B8",
+                                    "path":  "src/ReplayMod.UI/NativeReplayMenuEntry.cs"
+                                },
+                                {
+                                    "sha256":  "A7BED3BE4E4DCF4DACFDDB202568AD3123EB6BF9EF3060E9A6040C11EB18B13D",
+                                    "path":  "src/ReplayMod.UI/NativeSuiteStyle.cs"
+                                },
+                                {
+                                    "sha256":  "424A614C74834CF0D3411B5F0AB3A9D245A0436B5AF4E80B280C01B589C6F249",
+                                    "path":  "src/ReplayMod.UI/OverlayPlacement.cs"
+                                },
+                                {
+                                    "sha256":  "BEF498E0812848B586844B140EA72C87C36EB2A8F2AC41B514F1E6EAD3758302",
+                                    "path":  "src/ReplayMod.UI/StudioInputPolicy.cs"
+                                },
+                                {
+                                    "sha256":  "EC3403942F57DB93E5E5267B349B1FE587A498B96404209942D0F4CF0DB0BAF9",
+                                    "path":  "src/ReplayMod.UI/StudioLightControlMath.cs"
+                                },
+                                {
+                                    "sha256":  "338778B42D05EBD0083510932EDFC9BB4C13D7DD80E9BE634DF4132A74650297",
+                                    "path":  "src/ReplayMod.UI/SuiteLayout.cs"
+                                },
+                                {
+                                    "sha256":  "0D3D93839EA43CC3FFA0BF58753D64496E3780885E159C41B4A96590C1ECD21E",
+                                    "path":  "src/ReplayMod.UI/SuiteMenus.cs"
+                                },
+                                {
+                                    "sha256":  "30AC20CEA4777CE9B3DC7F207800A24B98E0E781C44C1E3DD02E0B3191F0798F",
+                                    "path":  "src/ReplayMod.UI/SuitePointer.cs"
+                                },
+                                {
+                                    "sha256":  "B0A326213FB7ECD86BD1BB166FB2E9A3EBD14094C70ACC6B997380506CBB9E56",
+                                    "path":  "src/ReplayMod.UI/SuiteRecovery.cs"
+                                },
+                                {
+                                    "sha256":  "E22D74AEFD918E6ECEEA522501B511FE1811A62A947565B89A205B5449E03AC5",
+                                    "path":  "src/ReplayMod.UI/SuiteTheme.cs"
+                                },
+                                {
+                                    "sha256":  "00B1E833068842B9394F2D1B365966CAAA22AA82DBF13BEC697C7B183F4ED71D",
+                                    "path":  "src/ReplayMod.UI/SuiteWidgets.cs"
+                                },
+                                {
+                                    "sha256":  "76E64C74E5B8F2B0D54DDEE71F5C4B6A2B5945FAD27E7413D0B7E5428616ADE9",
+                                    "path":  "src/ReplayMod.UI/TimelineMarkerGraphic.cs"
+                                },
+                                {
+                                    "sha256":  "38E779BE2378D233CCF46265E443C58CAA07801EDA3A252FCA66AE20143E1CC7",
+                                    "path":  "src/ReplayMod.UI/TimelineMarkers.cs"
+                                },
+                                {
+                                    "sha256":  "22D7E0DC641F700E07FF1A85C7FC656DEF28AB4F7F109F674DBADD516BBAE072",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.ActorIdentity.cs"
+                                },
+                                {
+                                    "sha256":  "4A57D6A123D5872FAAF09D7B08EC73F60BE21B492448C3C94586B83C436A8F12",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.AircraftLightControls.cs"
+                                },
+                                {
+                                    "sha256":  "BCAEF436C09D9C485A5A8F91BFCB222C00908DC777951B79B6F28B5E12F5E1D8",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.Appearance.cs"
+                                },
+                                {
+                                    "sha256":  "028A5683C283A1E303302FF40CDF73253EE8C78E81B12A5969DEDAD73A680E56",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.CockpitSeats.cs"
+                                },
+                                {
+                                    "sha256":  "B2430D3DEEC25A469A32E1372DE7211D528FF232F08F7875840E511EA6E146DC",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.cs"
+                                },
+                                {
+                                    "sha256":  "51701B9F8E3C3410AB04AC0FF06B9ABE2DAA854896A5B592CCDE4E00BD6E2436",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.Framing.cs"
+                                },
+                                {
+                                    "sha256":  "3EBFAB161BD9F07C271B6A52F0EAA69B289E60CC2485438353DF227339E97E9E",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.Lights.cs"
+                                },
+                                {
+                                    "sha256":  "CAC1DCE369B7CB9ED83163F23F24930ABEF1ED8AA2C123849C34D1292D661B3A",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.Motion.cs"
+                                },
+                                {
+                                    "sha256":  "550816D1C0F6C261321DC86F0D06F6742466E674177D54BA0CDACC263E6F45F8",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.ReplayDelete.cs"
+                                },
+                                {
+                                    "sha256":  "79E2F5F07A262049F03FCE9D354C05B3C3235ED3F262E83F435B58C5A97134AC",
+                                    "path":  "src/ReplayMod.UI/TrailerSuiteUi.ReplayRename.cs"
+                                },
+                                {
+                                    "sha256":  "36CA9EB11DF595FFA20271516FA4367066FE1EF818F5AF41375545CB19B97C08",
+                                    "path":  "src/ReplayMod/ConfigManager.cs"
+                                },
+                                {
+                                    "sha256":  "974D82EB2DCA8384E19AD03D1007C470E2EB64EEA89BCB822FA0E14519D80317",
+                                    "path":  "src/ReplayMod/KeyboardShortcutExtensions.cs"
+                                },
+                                {
+                                    "sha256":  "310C2AF01B1C77C28476FF060BEB49C049855203487E41A66CE810D2647A3197",
+                                    "path":  "src/ReplayMod/MainMenu.cs"
+                                },
+                                {
+                                    "sha256":  "F4FAA71F90D723F7D8F35C18AAF9EAEABBD85D3241E5329557114FFD19AA7B5D",
+                                    "path":  "src/ReplayMod/Plugin.cs"
+                                },
+                                {
+                                    "sha256":  "26D1495C0DFED7751B44DC25EC5175AE428837CF0754DC49563220A5A2C76F07",
+                                    "path":  "src/ReplayMod/PluginInfo.cs"
+                                },
+                                {
+                                    "sha256":  "2A308007D62387F8CF28192A852D40714315F213EF40EACAB66F1F9E050B4645",
+                                    "path":  "src/ReplayMod/ReplayRuntimeHost.cs"
+                                },
+                                {
+                                    "sha256":  "6632B8CB2084C8467C52A63A6DBCD0CB90210C815297C8CCFD10ADB0F436C0A5",
+                                    "path":  "src/System.Runtime.CompilerServices/IgnoresAccessChecksToAttribute.cs"
+                                }
+                            ],
+    "evidence":  "Evaluated project inputs plus local source/project closure; not a trace of arbitrary target-injected compiler items."
+}

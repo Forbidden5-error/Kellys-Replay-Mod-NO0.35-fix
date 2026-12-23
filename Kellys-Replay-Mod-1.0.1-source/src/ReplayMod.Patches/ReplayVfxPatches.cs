@@ -77,6 +77,30 @@ public static class ReplayFuelTankIgnitionPatch
     public static bool Prefix() => !ReplayRuntime.IsPlayback;
 }
 
+[HarmonyPatch(typeof(AeroPart), "OnCollisionEnter")]
+public static class ReplayAeroCollisionEnterPatch
+{
+    [HarmonyPrefix] public static bool Prefix(AeroPart __instance)
+        => !ReplayRuntime.IsPlayback || __instance?.parentUnit == null ||
+           !(ReplayManager.i?.Playback?.OwnsReplayAircraft(__instance.parentUnit as Aircraft) ?? false);
+}
+
+[HarmonyPatch(typeof(AeroPart), "OnCollisionStay")]
+public static class ReplayAeroCollisionStayPatch
+{
+    [HarmonyPrefix] public static bool Prefix(AeroPart __instance)
+        => !ReplayRuntime.IsPlayback || __instance?.parentUnit == null ||
+           !(ReplayManager.i?.Playback?.OwnsReplayAircraft(__instance.parentUnit as Aircraft) ?? false);
+}
+
+[HarmonyPatch(typeof(AeroPart), "Part_OnTensorBreak")]
+public static class ReplayAeroTensorBreakPatch
+{
+    [HarmonyPrefix] public static bool Prefix(AeroPart __instance)
+        => !ReplayRuntime.IsPlayback || __instance?.parentUnit == null ||
+           !(ReplayManager.i?.Playback?.OwnsReplayAircraft(__instance.parentUnit as Aircraft) ?? false);
+}
+
 [HarmonyPatch(typeof(DamageParticles), nameof(DamageParticles.ParentObjectCulled))]
 public static class ReplayDamageParticlesCullPatch
 {

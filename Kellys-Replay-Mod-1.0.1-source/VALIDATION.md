@@ -1,9 +1,30 @@
 # Kelly's Replay Mod 1.0.1 validation
 
 Plugin file: `Kellysreplaymod.dll`  
-Plugin SHA-256: **D79421BCB62A36D7A1E351F216B218C662AA2A14E03D7C478E6D1EF56FEEDA79**
+Plugin SHA-256: **533D292875F98AD14693E3780F1B594470211CC4E3EA637004D8ABFBDFBFDB4B**
 
-The Release plugin was compiled against the installed Nuclear Option 0.35 assemblies. `build-local.ps1` completed successfully: plugin build, source-input audit (8 rejection checks), and regression suite (485 passed, 0 failed).
+The Release plugin was compiled against the installed Nuclear Option 0.35 assemblies. `build-local.ps1` completed successfully: plugin build, source-input audit (306 mod-local sources, 0 violations), and regression suite (464 passed, 0 failed).
+
+## Ground and destruction replay fix
+
+The installed failing replay contains no recorded aircraft damage, detach, or aircraft-part-motion events, despite showing the airframe breaking up during playback. That establishes the breakup as playback-generated rather than part of the recording. The native 0.35 `Aircraft.SetSimplePhysics()` method merges attached AeroParts and recalculates mass, center of mass, and inertia. Replay setup must run it before caching/kinematicizing bodies; removing it left complex-physics part bodies outside the aircraft hierarchy and able to simulate while the root followed recorded transforms.
+
+Replay aircraft and child rigidbodies are kinematic, collisions and gravity are disabled for replay presentation bodies, Rigidbody interpolation is disabled, and root position updates no longer write Rigidbody position/rotation twice. Native aircraft updates remain enabled; replay gear contact simulation remains disabled by the existing targeted gear patch.
+
+Native `AeroPart` collision callbacks and tensor-break callbacks are skipped for replay-owned aircraft. Recorded `PartDamageEvent` damage is executed inside an explicit replay-damage scope; this preserves legitimate recorded HP/damage while suppressing newly generated collision damage outside the scope. The duplicate G-force Harmony patch was removed, leaving one playback guard.
+
+The 0.35 log also confirmed the camera-through-world option was failing closed: free-camera update contains four `Physics.Linecast` calls and uses `WaterManager.GetPositionOnWater`, while the old transpiler required exactly one linecast and the old sea-floor getter. The patch now redirects every camera linecast and bypasses the updated water clamp while the option is enabled.
+
+Automated acceptance completed:
+- Build: 36 compatibility warnings, 0 errors.
+- Source-input audit: 8 rejection checks and 306 source audit inputs passed.
+- Regression suite: 464 passed.
+- Existing aircraft lifecycle, visual gear, pose, seek, rolling clip and damage checkpoint checks passed.
+- User replay inspected read-only: 56,353 events / 26.02 seconds; zero `PartDamage`, `DetachPart`, or `AircraftPartMotion` events.
+
+Open runtime acceptance:
+- Ground taxi, takeoff, landing, nose pitch, gear compression, and free-camera collision bypass need in-game verification after restarting Nuclear Option.
+- Different aircraft and gear layouts are not covered by the CPU-only regression suite.
 
 Native runtime, in-game playback, visual and audio acceptance have not been performed for this 0.35 build. Those checks remain open; a successful compile and regression suite do not establish runtime acceptance.
 

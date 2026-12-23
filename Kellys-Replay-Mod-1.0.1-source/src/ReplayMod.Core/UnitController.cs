@@ -254,7 +254,7 @@ public partial class UnitController
 		}
 		unit.speed = velocity.magnitude;
 		unit.transform.SetPositionAndRotation(position, rotation);
-		if (unit.rb != null) { unit.rb.position = position; unit.rb.rotation = rotation; unit.rb.angularVelocity = Vector3.zero; }
+		if (unit.rb != null) unit.rb.angularVelocity = Vector3.zero;
 		if (unit.rb != null && !unit.rb.isKinematic)
 		{
 			unit.rb.velocity = velocity;
@@ -266,7 +266,7 @@ public partial class UnitController
 	{
 		unit.speed = snapshot.velocity.magnitude;
 		unit.transform.SetPositionAndRotation(snapshot.position.ToLocalPosition(), snapshot.rotation);
-		if (unit.rb != null) { unit.rb.position = snapshot.position.ToLocalPosition(); unit.rb.rotation = snapshot.rotation; unit.rb.angularVelocity = Vector3.zero; }
+		if (unit.rb != null) unit.rb.angularVelocity = Vector3.zero;
 		if (unit.rb != null && !unit.rb.isKinematic)
 		{
 			unit.rb.velocity = snapshot.velocity;
@@ -275,22 +275,24 @@ public partial class UnitController
 
 	private void ConfigureReplayPhysics(Unit unit)
 	{
+		if (unit is Aircraft aircraft && !aircraft.simplePhysics) aircraft.SetSimplePhysics();
 		if (!_replayBodies.TryGetValue(unit, out var bodies)) { bodies = unit.GetComponentsInChildren<Rigidbody>(); _replayBodies[unit] = bodies; }
 		foreach (var body in bodies) if (body != null)
 		{
 			body.detectCollisions = false;
 			body.useGravity = false;
 			body.isKinematic = true;
+			body.interpolation = RigidbodyInterpolation.None;
 			body.velocity = Vector3.zero;
 			body.angularVelocity = Vector3.zero;
 		}
 		if (_isRbDisabled.TryGetValue(unit.persistentID, out var configured) && configured) return;
-		if (unit is Aircraft aircraft && !aircraft.simplePhysics) aircraft.SetSimplePhysics();
 		foreach (var rb in unit.GetComponentsInChildren<Rigidbody>())
 		{
 			rb.detectCollisions = false;
 			rb.useGravity = false;
 			rb.isKinematic = true;
+			rb.interpolation = RigidbodyInterpolation.None;
 			rb.velocity = Vector3.zero;
 			rb.angularVelocity = Vector3.zero;
 		}
@@ -715,7 +717,8 @@ public partial class UnitController
 		if (part == null) return;
         if (_partHealthPresentation.TryRestoreSnapshot(part,e)) return;
 		part.hitPoints = e.hitPoints + e.pierce + e.blast + e.fire + e.impact;
-		part.ApplyDamage(e.pierce, e.blast, e.fire, e.impact);
+		using(ReplayRecordedDamageScope.Enter())
+		    part.ApplyDamage(e.pierce, e.blast, e.fire, e.impact);
         _partHealthPresentation.RefreshDamageShader(part,e);
 	}
 

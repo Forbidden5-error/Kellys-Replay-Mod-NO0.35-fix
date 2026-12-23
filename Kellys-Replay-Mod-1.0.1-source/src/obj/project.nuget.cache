@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "T6WG6OyCQZQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Julius - Zocken\\Downloads\\Kellys-Replay-Mod-KRM-1.0.0\\Kellys-Replay-Mod-KRM-1.0.0\\src\\ReplayMod.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Julius - Zocken\\.nuget\\packages\\bepinex.assemblypublicizer.msbuild\\0.4.3\\bepinex.assemblypublicizer.msbuild.0.4.3.nupkg.sha512",
+    "C:\\Users\\Julius - Zocken\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\Julius - Zocken\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

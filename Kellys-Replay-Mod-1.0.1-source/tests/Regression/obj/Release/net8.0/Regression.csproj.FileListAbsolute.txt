@@ -1,0 +1,17 @@
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.AssemblyInfoInputs.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.AssemblyInfo.cs
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.csproj.CoreCompileInputs.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\bin\Release\net8.0\Regression.exe
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\bin\Release\net8.0\Regression.deps.json
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\bin\Release\net8.0\Regression.runtimeconfig.json
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\bin\Release\net8.0\Regression.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\bin\Release\net8.0\Regression.pdb
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\bin\Release\net8.0\Newtonsoft.Json.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.csproj.AssemblyReference.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.csproj.Up2Date
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\refint\Regression.dll
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.pdb
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\Regression.genruntimeconfig.cache
+C:\Users\Julius - Zocken\Downloads\Kellys-Replay-Mod-KRM-1.0.0\Kellys-Replay-Mod-KRM-1.0.0\tests\Regression\obj\Release\net8.0\ref\Regression.dll

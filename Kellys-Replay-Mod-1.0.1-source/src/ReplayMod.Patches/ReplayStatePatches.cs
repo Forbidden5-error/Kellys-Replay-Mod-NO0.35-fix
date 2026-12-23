@@ -28,6 +28,14 @@ public static class ReplayBlastDamagePatch
     [HarmonyPrefix] public static bool Prefix() => !ReplayRuntime.IsPlayback;
 }
 
+[HarmonyPatch(typeof(UnitPart), nameof(UnitPart.ApplyDamage), new[]{typeof(float),typeof(float),typeof(float),typeof(float)})]
+public static class ReplayRecordedApplyDamagePatch
+{
+    [HarmonyPrefix] public static bool Prefix(UnitPart __instance)
+        => !ReplayRuntime.IsPlayback || ReplayRecordedDamageScope.IsActive ||
+           __instance?.parentUnit == null || !(ReplayManager.i?.Playback?.OwnsReplayAircraft(__instance.parentUnit as Aircraft) ?? false);
+}
+
 [HarmonyPatch(typeof(Aircraft), "CheckPhysicsLod")]
 public static class ReplayPhysicsLodPatch
 {

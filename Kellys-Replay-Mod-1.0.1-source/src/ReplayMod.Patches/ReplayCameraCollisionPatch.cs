@@ -22,27 +22,34 @@ public static class ReplayCameraCollision
     }
 
     public static float SeaFloor() => Bypass ? float.NegativeInfinity : Datum.LocalSeaY;
+    public static Vector3 WaterPosition(Vector3 position)
+    {
+        if(!Bypass)return WaterManager.GetPositionOnWater(position);
+        position.y=float.NegativeInfinity;
+        return position;
+    }
 
     public static IEnumerable<CodeInstruction> Rewrite(IEnumerable<CodeInstruction> instructions, MethodBase original)
     {
         var code = instructions.ToList();
         var nativeCast = AccessTools.Method(typeof(Physics), "Linecast", new[] { typeof(Vector3), typeof(Vector3), typeof(RaycastHit).MakeByRefType(), typeof(int) });
         var nativeSea = AccessTools.PropertyGetter(typeof(Datum), "LocalSeaY");
+        var nativeWaterPosition = AccessTools.Method(typeof(WaterManager), "GetPositionOnWater", new[] { typeof(Vector3) });
         var casts = code.Where(i => i.Calls(nativeCast)).ToArray();
         var seas = code.Where(i => i.Calls(nativeSea)).ToArray();
+        var waterPositions = nativeWaterPosition == null ? new CodeInstruction[0] : code.Where(i => i.Calls(nativeWaterPosition)).ToArray();
         bool free = original.DeclaringType == typeof(CameraFreeState);
-        if (casts.Length != 1 || (free && seas.Length > 1))
+        if (casts.Length == 0)
         {
             Plugin.logger.LogWarning("Replay camera collision option unavailable for " + original.DeclaringType.Name + ": game camera code changed.");
             return code;
         }
-        casts[0].opcode = OpCodes.Call;
-        casts[0].operand = AccessTools.Method(typeof(ReplayCameraCollision), nameof(Linecast));
-        if (free && seas.Length == 1)
-        {
-            seas[0].opcode = OpCodes.Call;
-            seas[0].operand = AccessTools.Method(typeof(ReplayCameraCollision), nameof(SeaFloor));
-        }
+        var replayLinecast = AccessTools.Method(typeof(ReplayCameraCollision), nameof(Linecast));
+        foreach (var cast in casts) { cast.opcode = OpCodes.Call; cast.operand = replayLinecast; }
+        var replaySeaFloor = AccessTools.Method(typeof(ReplayCameraCollision), nameof(SeaFloor));
+        foreach (var sea in seas) { sea.opcode = OpCodes.Call; sea.operand = replaySeaFloor; }
+        var replayWaterPosition = AccessTools.Method(typeof(ReplayCameraCollision), nameof(WaterPosition));
+        foreach (var waterPosition in waterPositions) { waterPosition.opcode = OpCodes.Call; waterPosition.operand = replayWaterPosition; }
         return code;
     }
 }
