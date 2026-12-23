@@ -31,14 +31,14 @@ public static class ReplayCameraCollision
         var casts = code.Where(i => i.Calls(nativeCast)).ToArray();
         var seas = code.Where(i => i.Calls(nativeSea)).ToArray();
         bool free = original.DeclaringType == typeof(CameraFreeState);
-        if (casts.Length != 1 || (free && seas.Length != 1))
+        if (casts.Length != 1 || (free && seas.Length > 1))
         {
             Plugin.logger.LogWarning("Replay camera collision option unavailable for " + original.DeclaringType.Name + ": game camera code changed.");
             return code;
         }
         casts[0].opcode = OpCodes.Call;
         casts[0].operand = AccessTools.Method(typeof(ReplayCameraCollision), nameof(Linecast));
-        if (free)
+        if (free && seas.Length == 1)
         {
             seas[0].opcode = OpCodes.Call;
             seas[0].operand = AccessTools.Method(typeof(ReplayCameraCollision), nameof(SeaFloor));
