@@ -7,6 +7,7 @@ Record a mission, then replay it with a timeline, free and tracking cameras, cam
 - Added compatibility for the 0.35 cargo APIs (`UnitCargo` / `CarriedUnit`) while preserving legacy mounted-cargo replay support. Initial carried-unit selections are not yet stored in replay files; see the validation notes.
 - Cargo and weapon guards no longer depend directly on the removed `MountedCargo` API.
 - Fixed plugin startup against 0.35's replacement airdrop RPC and updated the Pathfinder replay patch for the current method signature.
+- Replay aircraft bodies are now kinematic, preventing native aerodynamic forces from tilting taxiing aircraft between recorded poses.
 
 ## Highlights
 

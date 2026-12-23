@@ -276,13 +276,23 @@ public partial class UnitController
 	private void ConfigureReplayPhysics(Unit unit)
 	{
 		if (!_replayBodies.TryGetValue(unit, out var bodies)) { bodies = unit.GetComponentsInChildren<Rigidbody>(); _replayBodies[unit] = bodies; }
-		foreach (var body in bodies) if (body != null) { body.detectCollisions = false; body.useGravity = false; }
+		foreach (var body in bodies) if (body != null)
+		{
+			body.detectCollisions = false;
+			body.useGravity = false;
+			body.isKinematic = true;
+			body.velocity = Vector3.zero;
+			body.angularVelocity = Vector3.zero;
+		}
 		if (_isRbDisabled.TryGetValue(unit.persistentID, out var configured) && configured) return;
 		if (unit is Aircraft aircraft && !aircraft.simplePhysics) aircraft.SetSimplePhysics();
 		foreach (var rb in unit.GetComponentsInChildren<Rigidbody>())
 		{
 			rb.detectCollisions = false;
 			rb.useGravity = false;
+			rb.isKinematic = true;
+			rb.velocity = Vector3.zero;
+			rb.angularVelocity = Vector3.zero;
 		}
 		if (unit is Aircraft)
 			foreach (var part in unit.GetComponentsInChildren<AeroPart>()) part.UnregisterFromJob();
